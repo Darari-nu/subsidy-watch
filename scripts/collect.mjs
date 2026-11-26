@@ -8,6 +8,7 @@ import {
 } from "./lib/jgrants.mjs";
 
 import { validPreviousJgrants } from "./lib/classification.mjs";
+import { inspectOfficialUrl } from "./lib/url.mjs";
 
 const ROOT = new URL("../", import.meta.url);
 const CONFIG_PATH = new URL("config/sources.yaml", ROOT);
@@ -118,6 +119,16 @@ for (const keyword of source.keywords) {
 const today = todayInJapan();
 const collected = [];
 let detailFailures = 0;
+let droppedOfficialUrls = 0;
+// 端の空白・不可視文字を取り除いて検査。通れば正規化した値、通らなければ null（ログは ID と理由だけ・URL 本体は出さない）
+const cleanOfficialUrl = (id, value) => {
+  const { url, reason } = inspectOfficialUrl(value);
+  if (reason) {
+    droppedOfficialUrls += 1;
+    console.warn(`collect: official_url を捨てました id=${id} 理由=${reason}`);
+  }
+  return url;
+};
 
 const screening = config.screening ?? {};
 let screenedOut = 0;
@@ -157,6 +168,9 @@ for (const item of resultsById.values()) {
       console.warn(`collect: detail skip ${id}: ${error.message}`);
     }
   }
+
+  // 正しくない official_url は捨てる（前回データ由来の値も含む）
+  officialUrl = cleanOfficialUrl(id, officialUrl);
 
   const end = dateOnly(item.acceptance_end_datetime);
   if (!end) {
@@ -210,6 +224,16 @@ if (successfulKeywords === 0) {
     errors.push(`${reason}のため前回の有効データ${carriedOver}件を保持（消失防止）`);
     console.warn(`collect: carried over ${carriedOver} records (${reason})`);
   }
+}
+
+// 前回データから引き継いだ分も含め、official_url を最終検査（捨てた件数はログに出す）
+for (const record of collected) {
+  if (record.official_url !== undefined && record.official_url !== null) {
+    record.official_url = cleanOfficialUrl(record.id, record.official_url);
+  }
+}
+if (droppedOfficialUrls > 0) {
+  console.log(`collect: 正しくない official_url を${droppedOfficialUrls}件捨てました（null にしました）`);
 }
 
 await mkdir(CACHE_DIR, { recursive: true });
