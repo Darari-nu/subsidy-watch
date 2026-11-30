@@ -1188,6 +1188,24 @@
     "first_seen": "2026-11-27"
   },
   {
+    "id": "a0WfQ000003xRGzUAM",
+    "title": "【令和９年度・第１回】INPIT外国出願補助金",
+    "max_limit": 3000000,
+    "area": "全国",
+    "areas": [
+      "全国"
+    ],
+    "employees": "300名以下",
+    "start": "2026-11-30",
+    "end": "2026-12-21",
+    "status": "closing_soon",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003xRGzUAM",
+    "official_url": "https://www.inpit.go.jp/shien/gaikoku/index.html",
+    "catch": "中小企業者等の外国での特許、実用新案、意匠、商標の権利取得を支援します！",
+    "first_seen": "2026-11-30"
+  },
+  {
     "id": "a0WfQ0000043Od4UAE",
     "title": "「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（b-2：人材育成）の追加公募",
     "max_limit": 0,
@@ -1906,7 +1924,7 @@
     "employees": "従業員数の制約なし",
     "start": "2025-11-03",
     "end": "2026-12-30",
-    "status": "open",
+    "status": "closing_soon",
     "source": "jgrants",
     "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDQuHMAX",
     "official_url": null,
@@ -3105,6 +3123,24 @@
     "official_url": "https://www.gasproc.or.jp/",
     "catch": "都市ガス分野の災害対応・レジリエンス強化を目的に、中小の一般ガス導管事業者に、ガバナ遠隔監視システム導入を支援します。",
     "first_seen": "2026-10-30"
+  },
+  {
+    "id": "a0WJ200000CDdemMAD",
+    "title": "令和８年度東京都介護老人保健施設等整備資金利子補給補助金①",
+    "max_limit": 0,
+    "area": "東京都",
+    "areas": [
+      "東京都"
+    ],
+    "employees": "従業員数の制約なし",
+    "start": "2026-11-29",
+    "end": "2027-02-26",
+    "status": "new",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdemMAD",
+    "official_url": "https://www.fukushizaidan.jp",
+    "catch": "",
+    "first_seen": "2026-11-30"
   },
   {
     "id": "a0WJ200000CDY1VMAX",
