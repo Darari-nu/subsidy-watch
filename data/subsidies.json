@@ -1,698 +1,5 @@
 [
   {
-    "id": "jn-194799",
-    "title": "「茨城県特別高圧受電施設等電気料金支援事業」",
-    "area": "茨城県",
-    "areas": [
-      "茨城県"
-    ],
-    "employees": "規模指定なし",
-    "max_limit": null,
-    "start": "2026-10-26",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jnet21",
-    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/194799",
-    "official_url": null,
-    "catch": "",
-    "municipality": null,
-    "first_seen": "2026-10-28"
-  },
-  {
-    "id": "jn-195201",
-    "title": "「中小企業なりわい再建被災資産復旧事業補助金（医療業）について」",
-    "area": "青森県",
-    "areas": [
-      "青森県"
-    ],
-    "employees": "規模指定なし",
-    "max_limit": null,
-    "start": "2026-10-30",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jnet21",
-    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/195201",
-    "official_url": null,
-    "catch": "",
-    "municipality": "八戸市",
-    "first_seen": "2026-10-31"
-  },
-  {
-    "id": "jn-195033",
-    "title": "「中小企業なりわい再建被災資産復旧事業補助金（社会福祉）について」",
-    "area": "青森県",
-    "areas": [
-      "青森県"
-    ],
-    "employees": "規模指定なし",
-    "max_limit": null,
-    "start": "2026-10-30",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jnet21",
-    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/195033",
-    "official_url": null,
-    "catch": "",
-    "municipality": "八戸市",
-    "first_seen": "2026-10-30"
-  },
-  {
-    "id": "jn-195132",
-    "title": "「中小企業なりわい再建被災資産復旧事業補助金（農林水産業）について」",
-    "area": "青森県",
-    "areas": [
-      "青森県"
-    ],
-    "employees": "規模指定なし",
-    "max_limit": null,
-    "start": "2026-10-30",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jnet21",
-    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/195132",
-    "official_url": null,
-    "catch": "",
-    "municipality": "八戸市",
-    "first_seen": "2026-10-31"
-  },
-  {
-    "id": "jn-195032",
-    "title": "「民間特別養護老人ホーム緊急支援金を交付します」",
-    "area": "東京都",
-    "areas": [
-      "東京都"
-    ],
-    "employees": "規模指定なし",
-    "max_limit": null,
-    "start": null,
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jnet21",
-    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/195032",
-    "official_url": null,
-    "catch": "",
-    "municipality": "目黒区",
-    "first_seen": "2026-10-30"
-  },
-  {
-    "id": "jn-194811",
-    "title": "「令和8年度熊本県サービス付き高齢者向け住宅整備事業補助金（追加募集）令和8年度熊本県サービス付き高齢者向け住宅整備事業補助金」",
-    "area": "熊本県",
-    "areas": [
-      "熊本県"
-    ],
-    "employees": "規模指定なし",
-    "max_limit": 5,
-    "start": null,
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jnet21",
-    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/194811",
-    "official_url": null,
-    "catch": "",
-    "municipality": null,
-    "first_seen": "2026-10-28"
-  },
-  {
-    "id": "jn-194893",
-    "title": "「令和8年度農業経営継続緊急支援事業」",
-    "area": "新潟県",
-    "areas": [
-      "新潟県"
-    ],
-    "employees": "規模指定なし",
-    "max_limit": null,
-    "start": null,
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jnet21",
-    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/194893",
-    "official_url": null,
-    "catch": "",
-    "municipality": "燕市",
-    "first_seen": "2026-10-30"
-  },
-  {
-    "id": "a0WJ200000CDe6cMAD",
-    "title": "【沖縄】令和８年度中小企業最低賃金引上げ支援対策費補助金（業務改善助成金）",
-    "max_limit": 6000000,
-    "area": "沖縄県",
-    "areas": [
-      "沖縄県"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-08-31",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe6cMAD",
-    "official_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/shienjigyou/03.html",
-    "catch": "",
-    "first_seen": "2026-09-01"
-  },
-  {
-    "id": "a0WJ200000CDdueMAD",
-    "title": "【岩手】令和８年度中小企業最低賃金引上げ支援対策費補助金（業務改善助成金）",
-    "max_limit": 6000000,
-    "area": "岩手県",
-    "areas": [
-      "岩手県"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-08-31",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdueMAD",
-    "official_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/shienjigyou/03.html",
-    "catch": "",
-    "first_seen": "2026-09-01"
-  },
-  {
-    "id": "a0WJ200000CDe6YMAT",
-    "title": "【熊本】令和８年度中小企業最低賃金引上げ支援対策費補助金（業務改善助成金）",
-    "max_limit": 6000000,
-    "area": "熊本県",
-    "areas": [
-      "熊本県"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-08-31",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDe6YMAT",
-    "official_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/roudoukijun/zigyonushi/shienjigyou/03.html",
-    "catch": "",
-    "first_seen": "2026-09-01"
-  },
-  {
-    "id": "a0WJ200000CDddVMAT",
-    "title": "【山形県】令和8年度やまがた未来くるエネルギー補助金（山形県再生可能エネルギー等設備導入促進事業）",
-    "max_limit": 0,
-    "area": "山形県",
-    "areas": [
-      "山形県"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-04-16",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDddVMAT",
-    "official_url": "https://www.pref.yamagata.jp/050016/kurashi/kankyo/energy/saiseikanou/saiseikanou_hojo_h31.html",
-    "catch": "",
-    "first_seen": "2026-07-23"
-  },
-  {
-    "id": "a0WfQ000003ohEXUAY",
-    "title": "【第３回】中東情勢による原材料価格高騰に伴う経営基盤安定化緊急対策事業",
-    "max_limit": 20000000,
-    "area": "東京都",
-    "areas": [
-      "東京都"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-11-02",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003ohEXUAY",
-    "official_url": "https://www.tokyo-kosha.or.jp/support/josei/jigyo/chuto-kinkyu/index.html",
-    "catch": "中東情勢による原材料価格高騰の影響を受ける中小企業の原材料費の縮減や価格転嫁等に向けた取組を支援します",
-    "first_seen": "2026-11-02"
-  },
-  {
-    "id": "jn-194810",
-    "title": "【追加募集】令和8年度熊本県見守り付き住宅確保用配慮者専用賃貸住宅改修事業補助金【事業者募集】令和8年度熊本県見守り付き住宅確保要配慮者専用賃貸住宅等改修事業補助金",
-    "area": "熊本県",
-    "areas": [
-      "熊本県"
-    ],
-    "employees": "規模指定なし",
-    "max_limit": 8,
-    "start": null,
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jnet21",
-    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/194810",
-    "official_url": null,
-    "catch": "",
-    "municipality": null,
-    "first_seen": "2026-10-28"
-  },
-  {
-    "id": "a0WfQ0000046qPpUAI",
-    "title": "【島根県】令和8年度_中小企業等海外展開支援事業費補助金（海外出願支援事業）（第７回公募）",
-    "max_limit": 3000000,
-    "area": "島根県",
-    "areas": [
-      "島根県"
-    ],
-    "employees": "300名以下",
-    "start": "2026-11-01",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000046qPpUAI",
-    "official_url": "https://www.joho-shimane.or.jp/news/wanted_subsidy/11705",
-    "catch": "【島根県】外国出願補助金",
-    "first_seen": "2026-11-27"
-  },
-  {
-    "id": "jn-194775",
-    "title": "【特別高圧電力・LPガス利用事業者向け】第6弾エネルギー価格高騰に対する事業者支援の申請受付を開始します",
-    "area": "熊本県",
-    "areas": [
-      "熊本県"
-    ],
-    "employees": "規模指定なし",
-    "max_limit": null,
-    "start": "2026-10-30",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jnet21",
-    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/194775",
-    "official_url": null,
-    "catch": "",
-    "municipality": null,
-    "first_seen": "2026-10-28"
-  },
-  {
-    "id": "a0WJ200000CDYEGMA5",
-    "title": "【令和８年度】働き方改革推進支援助成金",
-    "max_limit": 13700000,
-    "area": "全国",
-    "areas": [
-      "全国"
-    ],
-    "employees": "300名以下",
-    "start": "2026-04-12",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYEGMA5",
-    "official_url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000120692_00001.html",
-    "catch": "働き方改革推進支援助成金は、生産性を向上させ、労働時間の削減等に向けた環境整備に取り組む中小企業事業主等を支援します。",
-    "first_seen": "2026-06-18"
-  },
-  {
-    "id": "a0WJ200000CDeYeMAL",
-    "title": "観光関連事業者のDX・経営力強化支援事業補助金（令和８年度第２回募集）",
-    "max_limit": 30000000,
-    "area": "東京都",
-    "areas": [
-      "東京都"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-10-18",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDeYeMAL",
-    "official_url": "https://www.tcvb.or.jp/jp/project/infra/DXmgmt/",
-    "catch": "東京都内の中小企業の観光関連事業者によるDXやデジタル化、新商品・サービス開発等を支援します！",
-    "first_seen": "2026-10-19"
-  },
-  {
-    "id": "a0WJ200000CDYfxMAH",
-    "title": "古賀市中小企業等向け太陽光発電設備導入補助金",
-    "max_limit": 4500000,
-    "area": "福岡県",
-    "areas": [
-      "福岡県"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-03-13",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYfxMAH",
-    "official_url": "https://www.city.koga.fukuoka.jp/cityhall/work/kankyo/013.php",
-    "catch": "古賀市内中小企業・中堅企業のエネルギー価格高騰対策と脱炭素化を支援！太陽光発電設備導入費用を最大450万円補助します。",
-    "first_seen": "2026-06-18"
-  },
-  {
-    "id": "a0WJ200000CDYzVMAX",
-    "title": "産業車両等の脱炭素化促進事業のうち、空港における脱炭素化促進事業① 空港における再エネ活用型GPU等導入支援（二酸化炭素排出抑制対策事業費等補助金）",
-    "max_limit": 150000000,
-    "area": "全国",
-    "areas": [
-      "全国"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-05-21",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYzVMAX",
-    "official_url": "https://www.heco-hojo.jp/",
-    "catch": "APU等（移動式GPU含む）から再生可能エネルギー由来電力の活用が可能なGPUへの切り替えを行う事業",
-    "first_seen": "2026-06-18"
-  },
-  {
-    "id": "a0WJ200000CDZDHMA5",
-    "title": "産業車両等の脱炭素化促進事業のうち、空港における脱炭素化促進事業②空港におけるEV・FCV型車両導入事業（二酸化炭素排出抑制対策事業費等補助金）",
-    "max_limit": 0,
-    "area": "全国",
-    "areas": [
-      "全国"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-07-02",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZDHMA5",
-    "official_url": "https://www.heco-hojo.jp/",
-    "catch": "空港内専用車両における電気自動車又は燃料電池自動車の導入を行う事業",
-    "first_seen": "2026-07-03"
-  },
-  {
-    "id": "a0WJ200000CDZ1GMAX",
-    "title": "産業車両等の脱炭素化促進事業のうち、空港における脱炭素化促進事業③空港におけるEV・FCV型車両改造事業（二酸化炭素排出抑制対策事業費等補助金）",
-    "max_limit": 0,
-    "area": "全国",
-    "areas": [
-      "全国"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-05-21",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZ1GMAX",
-    "official_url": "https://www.heco-hojo.jp/",
-    "catch": "空港内専用車両を電気自動車又は燃料電池自動車へ改造を行う事業",
-    "first_seen": "2026-06-18"
-  },
-  {
-    "id": "a0WJ200000CDZ04MAH",
-    "title": "産業車両等の脱炭素化促進事業のうち、港湾における脱炭素化促進事業（二酸化炭素排出抑制対策事業費等補助金）",
-    "max_limit": 100000000,
-    "area": "全国",
-    "areas": [
-      "全国"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-05-21",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZ04MAH",
-    "official_url": "https://www.heco-hojo.jp/",
-    "catch": "船舶へ電力を供給する陸上電力供給設備の導入事業、ハイブリッド型・水素換装型・水素燃料型・電気自動車型のコンテナ貨物を取り扱う荷役機械の導入事業、また既存のコンテナ貨物を取り扱う荷役機械をハイブリッド型・水素換装型・水素燃料型・電気自動車型へ改造を行う事業",
-    "first_seen": "2026-06-18"
-  },
-  {
-    "id": "a0WJ200000CDaTDMA1",
-    "title": "女性の活躍推進に向けた職場環境改善奨励金　支給申請",
-    "max_limit": 1800000,
-    "area": "東京都",
-    "areas": [
-      "東京都"
-    ],
-    "employees": "300名以下",
-    "start": "2026-11-01",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDaTDMA1",
-    "official_url": "https://jyokatsu-project.jp/program/",
-    "catch": "女性が活躍できる職場づくりを全力でサポート",
-    "first_seen": "2026-11-02"
-  },
-  {
-    "id": "a0WJ200000CDaTFMA1",
-    "title": "女性活躍情報公開促進奨励金　支給申請",
-    "max_limit": 200000,
-    "area": "東京都",
-    "areas": [
-      "東京都"
-    ],
-    "employees": "100名以下",
-    "start": "2026-11-01",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDaTFMA1",
-    "official_url": "https://jyokatsu-project.jp/program/",
-    "catch": "女性が活躍できる職場づくりを全力でサポート",
-    "first_seen": "2026-11-02"
-  },
-  {
-    "id": "a0WJ200000CDbYxMAL",
-    "title": "女性活躍情報公開促進奨励金　中止届",
-    "max_limit": 200000,
-    "area": "東京都",
-    "areas": [
-      "東京都"
-    ],
-    "employees": "100名以下",
-    "start": "2026-07-14",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbYxMAL",
-    "official_url": "https://jyokatsu-project.jp/program/",
-    "catch": "女性が活躍できる職場づくりを全力でサポート",
-    "first_seen": "2026-07-15"
-  },
-  {
-    "id": "a0WJ200000CDYsRMAX",
-    "title": "森・川・海ごみ削減実践活動支援事業補助金",
-    "max_limit": 100000,
-    "area": "静岡県",
-    "areas": [
-      "静岡県"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-04-13",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYsRMAX",
-    "official_url": "https://www.pref.shizuoka.jp/kurashikankyo/recycle/1040876/1077141.html",
-    "catch": "清掃活動の費用を助成します！！ きれいな海を未来に残していくために、清掃活動を行いませんか？",
-    "first_seen": "2026-06-18"
-  },
-  {
-    "id": "a0WfQ000003aZqLUAU",
-    "title": "成田空港の次代を担う若者の奨学金返還支援事業補助金",
-    "max_limit": 0,
-    "area": "全国",
-    "areas": [
-      "全国"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-09-30",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003aZqLUAU",
-    "official_url": "https://www.city.narita.chiba.jp/business/page0101_00103.html",
-    "catch": "成田空港内で働く若者の奨学金返還を支援する企業等に対して補助金を交付します。",
-    "first_seen": "2026-10-01"
-  },
-  {
-    "id": "a0WfQ000003ot1BUAQ",
-    "title": "東京都商店街防災力向上緊急支援事業",
-    "max_limit": 300000,
-    "area": "東京都",
-    "areas": [
-      "東京都"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-06-14",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003ot1BUAQ",
-    "official_url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/chushou/shoko/chiiki/jyosei#9",
-    "catch": "",
-    "first_seen": "2026-10-14"
-  },
-  {
-    "id": "a0WfQ000003ykxVUAQ",
-    "title": "福島県中小企業特別高圧電気料金支援補助金（第８次）",
-    "max_limit": 0,
-    "area": "福島県",
-    "areas": [
-      "福島県"
-    ],
-    "employees": "300名以下",
-    "start": "2026-11-01",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003ykxVUAQ",
-    "official_url": "https://www.pref.fukushima.lg.jp/sec/32011b/ehvp-subsidy.html",
-    "catch": "特別高圧電気料金補助金",
-    "first_seen": "2026-11-02"
-  },
-  {
-    "id": "a0WJ200000CDKBZMA5",
-    "title": "令和６年度　病院勤務者勤務環境改善事業・救急医療体制強化事業（実績報告）",
-    "max_limit": 0,
-    "area": "東京都",
-    "areas": [
-      "東京都"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2024-10-29",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDKBZMA5",
-    "official_url": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/sonota/kinmukankyoukaizen/kinmukankyoukaizenji",
-    "catch": "",
-    "first_seen": "2026-11-27"
-  },
-  {
-    "id": "a0WJ200000CDWQuMAP",
-    "title": "令和６年度病院勤務者勤務環境改善事業・救急医療体制強化事業【仕入控除税額報告】",
-    "max_limit": 0,
-    "area": "東京都",
-    "areas": [
-      "東京都"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2025-10-29",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDWQuMAP",
-    "official_url": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/sonota/kinmukankyoukaizen/kinmukankyoukaizenji",
-    "catch": "",
-    "first_seen": "2026-11-27"
-  },
-  {
-    "id": "a0WJ200000CDXyuMAH",
-    "title": "令和8年度　資源循環分野の脱炭素化促進事業",
-    "max_limit": 44000000,
-    "area": "全国",
-    "areas": [
-      "全国"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-04-14",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXyuMAH",
-    "official_url": "https://www.jwrf.or.jp/individual/prj_000369.html?20250401133227",
-    "catch": "海外展開支援：FS調査用補助金",
-    "first_seen": "2026-06-18"
-  },
-  {
-    "id": "a0WJ200000CDY36MAH",
-    "title": "令和８年度課題解決型製品・サービス等の販路拡大助成",
-    "max_limit": 1500000,
-    "area": "東京都",
-    "areas": [
-      "東京都"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-11-10",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY36MAH",
-    "official_url": "https://www.tokyo-kosha.or.jp/support/josei/jigyo/kadai-hanro/index.html",
-    "catch": "東京都の課題解決につながる製品・サービスの販路開拓を支援します！",
-    "first_seen": "2026-11-27"
-  },
-  {
-    "id": "a0WJ200000CDdNtMAL",
-    "title": "令和８年度障害者施設等物価高騰緊急対策事業",
-    "max_limit": 0,
-    "area": "東京都",
-    "areas": [
-      "東京都"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-08-06",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdNtMAL",
-    "official_url": "https://logoform.jp/form/tmgform/1521068",
-    "catch": "",
-    "first_seen": "2026-10-20"
-  },
-  {
-    "id": "a0WJ200000CDYUmMAP",
-    "title": "令和８年度多様な体験型観光推進事業補助金",
-    "max_limit": 2000000,
-    "area": "東京都",
-    "areas": [
-      "東京都"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-04-01",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYUmMAP",
-    "official_url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/tourism/kakusyu/beauty/",
-    "catch": "美容体験型観光提供事業者が、東京の高い美容技術を、外国人旅行者に向けた観光コンテンツとして活用する取組に対し、経費の一部を補助します。",
-    "first_seen": "2026-06-18"
-  },
-  {
-    "id": "a0WJ200000CDXvUMAX",
-    "title": "令和８年度東京都医療ＤＸ人材育成支援事業",
-    "max_limit": 500000,
-    "area": "東京都",
-    "areas": [
-      "東京都"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-04-14",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXvUMAX",
-    "official_url": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/jigyo/h_gaiyou/dx_zinzai",
-    "catch": "",
-    "first_seen": "2026-06-18"
-  },
-  {
-    "id": "a0WJ200000CDa1gMAD",
-    "title": "令和８年度二酸化炭素排出抑制対策事業費等補助金（運輸部門等の脱炭素化に向けた先進的システム社会実装促進事業のうち、農業機械の電動化促進事業）",
-    "max_limit": 72000000,
-    "area": "全国",
-    "areas": [
-      "全国"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-07-07",
-    "end": "2026-11-30",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDa1gMAD",
-    "official_url": "https://www.jataff.or.jp/project/dendo-nouki/index.html",
-    "catch": "農業機械の電動化促進事業",
-    "first_seen": "2026-07-08"
-  },
-  {
-    "id": "a0WJ200000CDYR2MAP",
-    "title": "令和８年度海外商標対策支援助成事業",
-    "max_limit": 5000000,
-    "area": "東京都",
-    "areas": [
-      "東京都"
-    ],
-    "employees": "300名以下",
-    "start": "2026-04-10",
-    "end": "2026-12-01",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDYR2MAP",
-    "official_url": "https://www.tokyo-kosha.or.jp/chizai/josei/syouhyoutaisaku/",
-    "catch": "",
-    "first_seen": "2026-06-18"
-  },
-  {
     "id": "a0WfQ0000047V4oUAE",
     "title": "「ナトリウムイオン電池に関する技術（特許）動向調査」の公募",
     "max_limit": 0,
@@ -857,6 +164,25 @@
     "first_seen": "2026-11-27"
   },
   {
+    "id": "jn-197358",
+    "title": "【12月14日提出期限】施設整備促進支援事業の追加募集に係る事業計画（活用意向調査の実施）について",
+    "area": "徳島県",
+    "areas": [
+      "徳島県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2026-12-14",
+    "status": "closing_soon",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197358",
+    "official_url": null,
+    "catch": "",
+    "municipality": null,
+    "first_seen": "2026-12-01"
+  },
+  {
     "id": "a0WJ200000CDXmVMAX",
     "title": "【令和８年度】INPIT外国出願補助金（中間手続補助）",
     "max_limit": 500000,
@@ -954,6 +280,24 @@
     "first_seen": "2026-06-18"
   },
   {
+    "id": "a0WJ200000CDXkTMAX",
+    "title": "令和８年度展示会出展助成事業",
+    "max_limit": 1500000,
+    "area": "東京都",
+    "areas": [
+      "東京都"
+    ],
+    "employees": "従業員数の制約なし",
+    "start": "2026-11-30",
+    "end": "2026-12-14",
+    "status": "closing_soon",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXkTMAX",
+    "official_url": "https://www.tokyo-kosha.or.jp/support/josei/jigyo/tenjikai/r8/index.html",
+    "catch": "ＢtoＢの展示会への出展費用等を助成します",
+    "first_seen": "2026-12-01"
+  },
+  {
     "id": "a0WfQ000003lu8IUAQ",
     "title": "【令和８年度】二酸化炭素排出抑制対策事業費等補助金（低炭素型建材活用新築ZEB支援事業）（三次公募）",
     "max_limit": 500000000,
@@ -970,6 +314,24 @@
     "official_url": "https://siz-kankyou.com/2026co2/teitansokenzai3/",
     "catch": "業務用建築物のネット・ゼロ・エネルギー化に必要な省エネ・省CO2性の高いシステムや設備機器等の導入及び低炭素型建材の導入を支援する補助金です。",
     "first_seen": "2026-10-17"
+  },
+  {
+    "id": "a0WfQ000004H0qvUAC",
+    "title": "2026年度～2027年度「脱炭素社会実現に向けた省エネルギー技術の研究開発・社会実装促進プログラムおよび戦略的省エネルギー技術革新プログラムの成果把握および分析業務等」の公募",
+    "max_limit": 0,
+    "area": "全国",
+    "areas": [
+      "全国"
+    ],
+    "employees": "従業員数の制約なし",
+    "start": "2026-12-01",
+    "end": "2026-12-15",
+    "status": "closing_soon",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004H0qvUAC",
+    "official_url": "https://www.nedo.go.jp/koubo/SM2_100001_00145.html",
+    "catch": "",
+    "first_seen": "2026-12-01"
   },
   {
     "id": "a0WfQ000003iibVUAQ",
@@ -1707,7 +1069,7 @@
     "max_limit": null,
     "start": "2026-12-01",
     "end": "2026-12-28",
-    "status": "upcoming",
+    "status": "closing_soon",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/196986",
     "official_url": null,
@@ -1932,6 +1294,25 @@
     "first_seen": "2026-06-18"
   },
   {
+    "id": "jn-197342",
+    "title": "【介護事業所向け】ケアプランデータ連携システム活用促進事業補助金を交付します！",
+    "area": "大阪府",
+    "areas": [
+      "大阪府"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2026-11-01",
+    "end": "2026-12-31",
+    "status": "closing_soon",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197342",
+    "official_url": null,
+    "catch": "",
+    "municipality": "東大阪市",
+    "first_seen": "2026-12-01"
+  },
+  {
     "id": "a0WJ200000CDY7KMAX",
     "title": "建築ＧＸ・ＤX推進事業（令和８年度）【代表事業者及び事業者の登録】",
     "max_limit": 0,
@@ -1942,12 +1323,30 @@
     "employees": "従業員数の制約なし",
     "start": "2026-04-07",
     "end": "2026-12-31",
-    "status": "open",
+    "status": "closing_soon",
     "source": "jgrants",
     "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY7KMAX",
     "official_url": "https://gxdx.jp/",
     "catch": "",
     "first_seen": "2026-06-18"
+  },
+  {
+    "id": "a0WJ200000CDaTDMA1",
+    "title": "女性の活躍推進に向けた職場環境改善奨励金　支給申請",
+    "max_limit": 1800000,
+    "area": "東京都",
+    "areas": [
+      "東京都"
+    ],
+    "employees": "300名以下",
+    "start": "2026-12-01",
+    "end": "2026-12-31",
+    "status": "closing_soon",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDaTDMA1",
+    "official_url": "https://jyokatsu-project.jp/program/",
+    "catch": "女性が活躍できる職場づくりを全力でサポート",
+    "first_seen": "2026-11-02"
   },
   {
     "id": "a0WJ200000CDbYvMAL",
@@ -1960,12 +1359,48 @@
     "employees": "300名以下",
     "start": "2026-07-01",
     "end": "2026-12-31",
-    "status": "open",
+    "status": "closing_soon",
     "source": "jgrants",
     "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbYvMAL",
     "official_url": "https://jyokatsu-project.jp/program/",
     "catch": "女性が活躍できる職場づくりを全力でサポート",
     "first_seen": "2026-07-02"
+  },
+  {
+    "id": "a0WJ200000CDaTFMA1",
+    "title": "女性活躍情報公開促進奨励金　支給申請",
+    "max_limit": 200000,
+    "area": "東京都",
+    "areas": [
+      "東京都"
+    ],
+    "employees": "100名以下",
+    "start": "2026-12-01",
+    "end": "2026-12-31",
+    "status": "closing_soon",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDaTFMA1",
+    "official_url": "https://jyokatsu-project.jp/program/",
+    "catch": "女性が活躍できる職場づくりを全力でサポート",
+    "first_seen": "2026-11-02"
+  },
+  {
+    "id": "a0WJ200000CDbYxMAL",
+    "title": "女性活躍情報公開促進奨励金　中止届",
+    "max_limit": 200000,
+    "area": "東京都",
+    "areas": [
+      "東京都"
+    ],
+    "employees": "100名以下",
+    "start": "2026-08-14",
+    "end": "2026-12-31",
+    "status": "closing_soon",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbYxMAL",
+    "official_url": "https://jyokatsu-project.jp/program/",
+    "catch": "女性が活躍できる職場づくりを全力でサポート",
+    "first_seen": "2026-07-15"
   },
   {
     "id": "a0WJ200000CDbYuMAL",
@@ -1978,7 +1413,7 @@
     "employees": "100名以下",
     "start": "2026-07-01",
     "end": "2026-12-31",
-    "status": "open",
+    "status": "closing_soon",
     "source": "jgrants",
     "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbYuMAL",
     "official_url": "https://jyokatsu-project.jp/program/",
@@ -2002,7 +1437,7 @@
     "employees": "従業員数の制約なし",
     "start": "2026-09-07",
     "end": "2026-12-31",
-    "status": "open",
+    "status": "closing_soon",
     "source": "jgrants",
     "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDaTCMA1",
     "official_url": "https://www.tokyo-kosha.or.jp/support/josei/kigyoka/index.html",
@@ -2020,7 +1455,7 @@
     "employees": "従業員数の制約なし",
     "start": "2026-07-01",
     "end": "2026-12-31",
-    "status": "open",
+    "status": "closing_soon",
     "source": "jgrants",
     "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDZ2OMAX",
     "official_url": "https://gxdx.jp/",
@@ -2038,7 +1473,7 @@
     "employees": "従業員数の制約なし",
     "start": "2026-10-14",
     "end": "2026-12-31",
-    "status": "open",
+    "status": "closing_soon",
     "source": "jgrants",
     "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003ePpBUAU",
     "official_url": null,
@@ -2128,13 +1563,32 @@
     "max_limit": null,
     "start": "2026-12-01",
     "end": "2027-01-15",
-    "status": "upcoming",
+    "status": "open",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/195034",
     "official_url": null,
     "catch": "",
     "municipality": null,
     "first_seen": "2026-10-30"
+  },
+  {
+    "id": "jn-197356",
+    "title": "「令和8年度 第4回 とっとり起業化促進事業助成金公募のご案内」",
+    "area": "鳥取県",
+    "areas": [
+      "鳥取県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2026-12-01",
+    "end": "2027-01-15",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197356",
+    "official_url": null,
+    "catch": "",
+    "municipality": null,
+    "first_seen": "2026-12-01"
   },
   {
     "id": "jn-197146",
@@ -2321,6 +1775,25 @@
     "catch": "",
     "municipality": "和歌山市",
     "first_seen": "2026-10-31"
+  },
+  {
+    "id": "jn-197145",
+    "title": "【事業者向け】西原村燃料等高騰対策中小企業緊急支援金のお知らせ",
+    "area": "熊本県",
+    "areas": [
+      "熊本県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-01-29",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197145",
+    "official_url": null,
+    "catch": "",
+    "municipality": "西原村",
+    "first_seen": "2026-11-28"
   },
   {
     "id": "a0WJ200000CDVn4MAH",
@@ -2669,6 +2142,24 @@
     "first_seen": "2026-10-01"
   },
   {
+    "id": "a0WJ200000CDdNtMAL",
+    "title": "令和８年度障害者施設等物価高騰緊急対策事業",
+    "max_limit": 0,
+    "area": "東京都",
+    "areas": [
+      "東京都"
+    ],
+    "employees": "従業員数の制約なし",
+    "start": "2026-08-06",
+    "end": "2027-01-31",
+    "status": "open",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDdNtMAL",
+    "official_url": "https://logoform.jp/form/tmgform/1521068",
+    "catch": "",
+    "first_seen": "2026-10-20"
+  },
+  {
     "id": "jn-195030",
     "title": "「中小企業等省エネ化・生産性向上補助金【B.生産性向上枠】」",
     "area": "神奈川県",
@@ -2777,6 +2268,25 @@
     "catch": "",
     "municipality": null,
     "first_seen": "2026-10-29"
+  },
+  {
+    "id": "jn-197279",
+    "title": "「2027年度事業化案件研究調査事業の募集について（1/18～2/12）」",
+    "area": "徳島県",
+    "areas": [
+      "徳島県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": 1000000,
+    "start": "2027-01-18",
+    "end": "2027-02-12",
+    "status": "upcoming",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197279",
+    "official_url": null,
+    "catch": "",
+    "municipality": null,
+    "first_seen": "2026-12-01"
   },
   {
     "id": "jn-195031",
@@ -3143,6 +2653,78 @@
     "first_seen": "2026-11-30"
   },
   {
+    "id": "a0WfQ000004REW1UAO",
+    "title": "令和８年度東京都介護老人保健施設等整備資金利子補給補助金➁",
+    "max_limit": 0,
+    "area": "東京都",
+    "areas": [
+      "東京都"
+    ],
+    "employees": "従業員数の制約なし",
+    "start": "2026-11-29",
+    "end": "2027-02-26",
+    "status": "new",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004REW1UAO",
+    "official_url": "https://www.fukushizaidan.jp",
+    "catch": "",
+    "first_seen": "2026-12-01"
+  },
+  {
+    "id": "a0WfQ000004RFGnUAO",
+    "title": "令和８年度東京都介護老人保健施設等整備資金利子補給補助金③",
+    "max_limit": 0,
+    "area": "東京都",
+    "areas": [
+      "東京都"
+    ],
+    "employees": "従業員数の制約なし",
+    "start": "2026-11-29",
+    "end": "2027-02-26",
+    "status": "new",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004RFGnUAO",
+    "official_url": "https://www.fukushizaidan.jp",
+    "catch": "",
+    "first_seen": "2026-12-01"
+  },
+  {
+    "id": "a0WfQ000004RFQTUA4",
+    "title": "令和８年度東京都介護老人保健施設等整備資金利子補給補助金➃",
+    "max_limit": 0,
+    "area": "東京都",
+    "areas": [
+      "東京都"
+    ],
+    "employees": "従業員数の制約なし",
+    "start": "2026-11-29",
+    "end": "2027-02-26",
+    "status": "new",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004RFQTUA4",
+    "official_url": "https://www.fukushizaidan.jp",
+    "catch": "",
+    "first_seen": "2026-12-01"
+  },
+  {
+    "id": "a0WfQ000004RG4nUAG",
+    "title": "令和８年度東京都介護老人保健施設等整備資金利子補給補助金➄",
+    "max_limit": 0,
+    "area": "東京都",
+    "areas": [
+      "東京都"
+    ],
+    "employees": "従業員数の制約なし",
+    "start": "2026-11-29",
+    "end": "2027-02-26",
+    "status": "new",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004RG4nUAG",
+    "official_url": "https://www.fukushizaidan.jp",
+    "catch": "",
+    "first_seen": "2026-12-01"
+  },
+  {
     "id": "a0WJ200000CDY1VMAX",
     "title": "【長野県茅野市】製造業等労務環境改善・競争力強化促進補助金",
     "max_limit": 0,
@@ -3315,7 +2897,7 @@
     "max_limit": null,
     "start": "2026-12-01",
     "end": "2027-03-01",
-    "status": "upcoming",
+    "status": "new",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/196984",
     "official_url": null,
@@ -5103,6 +4685,24 @@
     "official_url": "https://www.shigotozaidan.or.jp/koyo-kankyo/boshu/kaigodenshi.html",
     "catch": "従業員の介護休業取得・就業継続を推進する都内中小企業等を応援します！",
     "first_seen": "2026-07-02"
+  },
+  {
+    "id": "a0WfQ00000458U5UAI",
+    "title": "令和８年度介護支援専門員再就業等支援事業の実施に伴う介護と仕事の両立支援制度整備奨励金",
+    "max_limit": 1000000,
+    "area": "東京都",
+    "areas": [
+      "東京都"
+    ],
+    "employees": "300名以下",
+    "start": "2026-10-28",
+    "end": "2027-03-31",
+    "status": "new",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ00000458U5UAI",
+    "official_url": "https://www.fukushi1.metro.tokyo.lg.jp/ryoritsusienkin/",
+    "catch": "中小企業の介護離職を防ぐ取組を、東京都が支援します",
+    "first_seen": "2026-12-01"
   },
   {
     "id": "a0WJ200000CDacWMAT",
