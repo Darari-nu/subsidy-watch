@@ -298,6 +298,25 @@
     "first_seen": "2026-12-01"
   },
   {
+    "id": "jn-197370",
+    "title": "「申込締切間近　物価高騰対策支援金　申込締切【12月15日（火）】」",
+    "area": "新潟県",
+    "areas": [
+      "新潟県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2026-12-15",
+    "status": "closing_soon",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197370",
+    "official_url": null,
+    "catch": "",
+    "municipality": "見附市",
+    "first_seen": "2026-12-03"
+  },
+  {
     "id": "a0WfQ000003lu8IUAQ",
     "title": "【令和８年度】二酸化炭素排出抑制対策事業費等補助金（低炭素型建材活用新築ZEB支援事業）（三次公募）",
     "max_limit": 500000000,
@@ -659,6 +678,25 @@
     "first_seen": "2026-10-28"
   },
   {
+    "id": "jn-197366",
+    "title": "「農業所得向上支援事業」",
+    "area": "長崎県",
+    "areas": [
+      "長崎県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2026-12-01",
+    "end": "2026-12-25",
+    "status": "closing_soon",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197366",
+    "official_url": null,
+    "catch": "",
+    "municipality": "大村市",
+    "first_seen": "2026-12-03"
+  },
+  {
     "id": "jn-194796",
     "title": "「兵庫県地場産業等LPガス価格高騰対策一時支援金（令和8年度6月補正）」",
     "area": "兵庫県",
@@ -676,6 +714,25 @@
     "catch": "",
     "municipality": null,
     "first_seen": "2026-10-28"
+  },
+  {
+    "id": "jn-197364",
+    "title": "「令和8年度　横手市6次産業化推進支援事業補助金3次募集開始のお知らせ」",
+    "area": "秋田県",
+    "areas": [
+      "秋田県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2026-12-01",
+    "end": "2026-12-25",
+    "status": "closing_soon",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197364",
+    "official_url": null,
+    "catch": "",
+    "municipality": "横手市",
+    "first_seen": "2026-12-03"
   },
   {
     "id": "jn-194743",
@@ -1040,6 +1097,25 @@
     "first_seen": "2026-10-31"
   },
   {
+    "id": "jn-197411",
+    "title": "「神戸市知的財産出願支援補助金　公募開始！」",
+    "area": "兵庫県",
+    "areas": [
+      "兵庫県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2026-12-01",
+    "end": "2026-12-28",
+    "status": "closing_soon",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197411",
+    "official_url": null,
+    "catch": "",
+    "municipality": "神戸市",
+    "first_seen": "2026-12-03"
+  },
+  {
     "id": "jn-194774",
     "title": "「平塚市貨物運送事業者燃料高騰対策支援金」",
     "area": "神奈川県",
@@ -1057,6 +1133,25 @@
     "catch": "",
     "municipality": "平塚市",
     "first_seen": "2026-10-28"
+  },
+  {
+    "id": "jn-197409",
+    "title": "「令和8年度ユニバーサルツーリズム推進機器導入等補助事業の申請受付期間を延長します」",
+    "area": "長野県",
+    "areas": [
+      "長野県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2026-12-28",
+    "status": "closing_soon",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197409",
+    "official_url": null,
+    "catch": "",
+    "municipality": null,
+    "first_seen": "2026-12-03"
   },
   {
     "id": "jn-196986",
@@ -1481,6 +1576,25 @@
     "first_seen": "2026-10-15"
   },
   {
+    "id": "jn-197362",
+    "title": "「八王子市介護サービス事業所等物価高騰対策支援金（令和8年7月から令和9年3月分まで）交付事業について」",
+    "area": "東京都",
+    "areas": [
+      "東京都"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2026-12-01",
+    "end": "2027-01-08",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197362",
+    "official_url": null,
+    "catch": "",
+    "municipality": "八王子市",
+    "first_seen": "2026-12-03"
+  },
+  {
     "id": "a0WJ200000CDK7OMAX",
     "title": "中小企業の外国人従業員に対する研修等支援助成金（ウクライナ避難民採用企業コース）",
     "max_limit": 500000,
@@ -1701,6 +1815,25 @@
     "first_seen": "2026-10-28"
   },
   {
+    "id": "jn-197361",
+    "title": "「令和8年度　ふくいの逸品創造ファンド事業」",
+    "area": "福井県",
+    "areas": [
+      "福井県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2026-12-01",
+    "end": "2027-01-29",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197361",
+    "official_url": null,
+    "catch": "",
+    "municipality": null,
+    "first_seen": "2026-12-03"
+  },
+  {
     "id": "jn-194698",
     "title": "「令和8年度観音寺市漁業者物価高騰対策支援金のお知らせ」",
     "area": "香川県",
@@ -1775,6 +1908,25 @@
     "catch": "",
     "municipality": "和歌山市",
     "first_seen": "2026-10-31"
+  },
+  {
+    "id": "jn-197363",
+    "title": "【事業者向け】清水町物価高騰事業者支援給付金（第2弾）",
+    "area": "静岡県",
+    "areas": [
+      "静岡県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2026-12-01",
+    "end": "2027-01-29",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197363",
+    "official_url": null,
+    "catch": "",
+    "municipality": "清水町",
+    "first_seen": "2026-12-03"
   },
   {
     "id": "jn-197145",
@@ -2363,6 +2515,25 @@
     "first_seen": "2026-10-31"
   },
   {
+    "id": "jn-197369",
+    "title": "「徳島県臨床研修等一時支援金の募集について（令和9年度に研修等を開始する方）」",
+    "area": "徳島県",
+    "areas": [
+      "徳島県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2026-11-30",
+    "end": "2027-02-26",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197369",
+    "official_url": null,
+    "catch": "",
+    "municipality": null,
+    "first_seen": "2026-12-03"
+  },
+  {
     "id": "jn-194812",
     "title": "「物流効率化支援に係る補助事業について」",
     "area": "宮崎県",
@@ -2380,6 +2551,25 @@
     "catch": "",
     "municipality": null,
     "first_seen": "2026-10-28"
+  },
+  {
+    "id": "jn-197367",
+    "title": "「要望調査について（令和9年度倉敷市耕作放棄地対策事業費補助金）」",
+    "area": "岡山県",
+    "areas": [
+      "岡山県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2026-12-14",
+    "end": "2027-02-26",
+    "status": "upcoming",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197367",
+    "official_url": null,
+    "catch": "",
+    "municipality": "倉敷市",
+    "first_seen": "2026-12-03"
   },
   {
     "id": "jn-194894",
