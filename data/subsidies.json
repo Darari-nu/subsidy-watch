@@ -1,41 +1,5 @@
 [
   {
-    "id": "a0WfQ0000047V4oUAE",
-    "title": "「ナトリウムイオン電池に関する技術（特許）動向調査」の公募",
-    "max_limit": 0,
-    "area": "全国",
-    "areas": [
-      "全国"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-11-20",
-    "end": "2026-12-03",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000047V4oUAE",
-    "official_url": "https://www.nedo.go.jp/koubo/DA2_100359.html",
-    "catch": "",
-    "first_seen": "2026-11-27"
-  },
-  {
-    "id": "a0WJ200000CDbyjMAD",
-    "title": "令和８年度ゼロエミッション船等の導入支援事業",
-    "max_limit": 0,
-    "area": "全国",
-    "areas": [
-      "全国"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-08-24",
-    "end": "2026-12-03",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbyjMAD",
-    "official_url": "https://pizes.jstra.jp/contact/",
-    "catch": "ゼロエミッション船等の導入を支援します。",
-    "first_seen": "2026-08-25"
-  },
-  {
     "id": "a0WfQ0000049aA1UAI",
     "title": "「次世代バイオものづくり製造基盤技術に関する調査」の公募",
     "max_limit": 0,
@@ -1742,6 +1706,25 @@
     "first_seen": "2026-06-18"
   },
   {
+    "id": "jn-197559",
+    "title": "「令和8年度「徳島県船員確保による海運業活性化支援費補助金」のご案内」",
+    "area": "徳島県",
+    "areas": [
+      "徳島県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2026-12-21",
+    "end": "2027-01-18",
+    "status": "upcoming",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197559",
+    "official_url": null,
+    "catch": "",
+    "municipality": null,
+    "first_seen": "2026-12-04"
+  },
+  {
     "id": "a0WJ200000CDeC1MAL",
     "title": "2026年度「ディープテック・スタートアップ支援基金／国際共同研究開発」の公募",
     "max_limit": 0,
@@ -1813,6 +1796,25 @@
     "catch": "",
     "municipality": "佐久市",
     "first_seen": "2026-10-28"
+  },
+  {
+    "id": "jn-197436",
+    "title": "「上天草市令和7年8月豪雨災害利子補給補助金について」",
+    "area": "熊本県",
+    "areas": [
+      "熊本県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-01-29",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197436",
+    "official_url": null,
+    "catch": "",
+    "municipality": "上天草市",
+    "first_seen": "2026-12-04"
   },
   {
     "id": "jn-197361",
@@ -2310,6 +2312,25 @@
     "official_url": "https://logoform.jp/form/tmgform/1521068",
     "catch": "",
     "first_seen": "2026-10-20"
+  },
+  {
+    "id": "jn-197388",
+    "title": "「中小企業等省エネ化・生産性向上補助金【A.省エネ枠】」",
+    "area": "神奈川県",
+    "areas": [
+      "神奈川県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-02-01",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197388",
+    "official_url": null,
+    "catch": "",
+    "municipality": "横須賀市",
+    "first_seen": "2026-12-04"
   },
   {
     "id": "jn-195030",
@@ -2915,6 +2936,25 @@
     "first_seen": "2026-12-01"
   },
   {
+    "id": "jn-197547",
+    "title": "「稲作経営支援事業費補助金」",
+    "area": "秋田県",
+    "areas": [
+      "秋田県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2026-12-01",
+    "end": "2027-02-28",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197547",
+    "official_url": null,
+    "catch": "",
+    "municipality": "大仙市",
+    "first_seen": "2026-12-04"
+  },
+  {
     "id": "a0WJ200000CDY1VMAX",
     "title": "【長野県茅野市】製造業等労務環境改善・競争力強化促進補助金",
     "max_limit": 0,
@@ -3094,6 +3134,25 @@
     "catch": "",
     "municipality": "佐倉市",
     "first_seen": "2026-11-27"
+  },
+  {
+    "id": "jn-197566",
+    "title": "「省エネ診断支援補助事業」",
+    "area": "栃木県",
+    "areas": [
+      "栃木県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-03-01",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197566",
+    "official_url": null,
+    "catch": "",
+    "municipality": "那須塩原市",
+    "first_seen": "2026-12-04"
   },
   {
     "id": "a0WJ200000CDYUVMA5",
@@ -3405,6 +3464,25 @@
     "first_seen": "2026-06-18"
   },
   {
+    "id": "jn-197426",
+    "title": "「坂井市大雨被害繊維原材料再購入支援事業費補助金」",
+    "area": "福井県",
+    "areas": [
+      "福井県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-03-26",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197426",
+    "official_url": null,
+    "catch": "",
+    "municipality": "坂井市",
+    "first_seen": "2026-12-04"
+  },
+  {
     "id": "a0WJ200000CDY72MAH",
     "title": "令和８年度東京港物流効率化等事業補助金",
     "max_limit": 272000000,
@@ -3440,6 +3518,25 @@
     "catch": "",
     "municipality": "鏡野町",
     "first_seen": "2026-10-24"
+  },
+  {
+    "id": "jn-197405",
+    "title": "「令和8年度　Airソーラー設置事業者支援事業」",
+    "area": "東京都",
+    "areas": [
+      "東京都"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-03-31",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197405",
+    "official_url": null,
+    "catch": "",
+    "municipality": null,
+    "first_seen": "2026-12-04"
   },
   {
     "id": "a0WJ200000CDZz6MAH",
@@ -4967,6 +5064,25 @@
     "first_seen": "2026-06-18"
   },
   {
+    "id": "jn-197442",
+    "title": "「小布施町障がい福祉サービス事業所等整備事業費補助金に係る応募者を公募します」",
+    "area": "長野県",
+    "areas": [
+      "長野県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2026-12-01",
+    "end": "2027-05-31",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197442",
+    "official_url": null,
+    "catch": "",
+    "municipality": "小布施町",
+    "first_seen": "2026-12-04"
+  },
+  {
     "id": "a0WJ200000CDbosMAD",
     "title": "【令和8年度】地域医療確保に係る緊急・臨時支援事業支援金",
     "max_limit": 14541000000,
@@ -5021,8 +5137,8 @@
     "first_seen": "2026-06-18"
   },
   {
-    "id": "a0WfQ000004MP0fUAG",
-    "title": "東京都生産性向上・職場環境整備等支援事業補助金　消費税仕入控除税額報告",
+    "id": "a0WfQ000004OKWLUA4",
+    "title": "東京都生産性向上・職場環境整備等支援事業補助金_消費税仕入控除税額報告",
     "max_limit": 0,
     "area": "東京都",
     "areas": [
@@ -5033,10 +5149,10 @@
     "end": "2027-05-31",
     "status": "new",
     "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004MP0fUAG",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004OKWLUA4",
     "official_url": "https://logoform.jp/form/tmgform/1919990",
     "catch": "",
-    "first_seen": "2026-11-28"
+    "first_seen": "2026-12-04"
   },
   {
     "id": "a0WJ200000CDdL9MAL",
