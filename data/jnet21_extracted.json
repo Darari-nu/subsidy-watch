@@ -1882,5 +1882,20 @@
     "page_text": "",
     "model": "claude-haiku-5-5",
     "at": "2026-12-04T10:36:27.598Z"
+  },
+  "jn-197670": {
+    "hash": "b5e2e6d592614346",
+    "prefecture": "和歌山県",
+    "municipality": "白浜町",
+    "deadline": "2027-01-26",
+    "start": null,
+    "max_limit": null,
+    "who": "宿泊事業者",
+    "what": "宿泊税の導入に伴う既存システムの改修等に要する経費",
+    "amount": "経費の一部を補助（補助率・上限額は不明）",
+    "note": "申込方法ほか詳細情報は「詳細情報を見る」から確認すること",
+    "page_text": "",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-06T02:11:29.414Z"
   }
 }

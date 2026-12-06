@@ -1870,7 +1870,7 @@
     "max_limit": null,
     "start": "2026-11-25",
     "end": "2027-01-15",
-    "status": "new",
+    "status": "open",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197146",
     "official_url": null,
@@ -1969,6 +1969,25 @@
     "official_url": null,
     "catch": "",
     "municipality": "多治見市",
+    "first_seen": "2026-12-04"
+  },
+  {
+    "id": "jn-197670",
+    "title": "「白浜町宿泊税対応システム改修等事業補助金のご案内」",
+    "area": "和歌山県",
+    "areas": [
+      "和歌山県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-01-26",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197670",
+    "official_url": null,
+    "catch": "",
+    "municipality": "白浜町",
     "first_seen": "2026-12-04"
   },
   {
@@ -2132,7 +2151,7 @@
     "max_limit": null,
     "start": "2026-11-27",
     "end": "2027-01-29",
-    "status": "new",
+    "status": "open",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197147",
     "official_url": null,
@@ -2189,7 +2208,7 @@
     "max_limit": null,
     "start": null,
     "end": "2027-01-29",
-    "status": "new",
+    "status": "open",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197145",
     "official_url": null,
