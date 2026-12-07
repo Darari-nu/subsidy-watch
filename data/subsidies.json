@@ -672,7 +672,7 @@
     "max_limit": null,
     "start": "2026-12-07",
     "end": "2026-12-25",
-    "status": "upcoming",
+    "status": "closing_soon",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197627",
     "official_url": null,
@@ -1079,6 +1079,25 @@
     "official_url": "https://www.tokyo-kosha.or.jp/support/josei/jigyo/shokei-seicho-hanro/index.html",
     "catch": "更なる企業の成長を目指す後継者が取り組む新規事業展開を支援します！！",
     "first_seen": "2026-11-27"
+  },
+  {
+    "id": "jn-197648",
+    "title": "「海南市中小企業設備投資促進事業補助金の募集」",
+    "area": "和歌山県",
+    "areas": [
+      "和歌山県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2026-12-28",
+    "status": "closing_soon",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197648",
+    "official_url": null,
+    "catch": "",
+    "municipality": "海南市",
+    "first_seen": "2026-12-04"
   },
   {
     "id": "jn-195124",
