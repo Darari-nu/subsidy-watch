@@ -1,6 +1,11 @@
 {
-  "last_sweep": "2026-12-12T10:55:51.475Z",
-  "status": "ok",
-  "count": 479,
-  "errors": []
+  "last_sweep": "2026-12-13T09:01:35.037Z",
+  "status": "partial",
+  "count": 480,
+  "errors": [
+    "\"ものづくり\": HTTP 429 Too Many Requests",
+    "\"雇用\": HTTP 429 Too Many Requests",
+    "\"創業\": HTTP 429 Too Many Requests",
+    "キーワード3件失敗のため前回の有効データ4件を保持（消失防止）"
+  ]
 }

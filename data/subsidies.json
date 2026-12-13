@@ -2138,7 +2138,7 @@
     "employees": "従業員数の制約なし",
     "start": "2026-12-11",
     "end": "2027-01-12",
-    "status": "new",
+    "status": "closing_soon",
     "source": "jgrants",
     "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000046M0LUAU",
     "official_url": "https://www.nedo.go.jp/koubo/CD2_100458.html",
@@ -2156,7 +2156,7 @@
     "max_limit": null,
     "start": null,
     "end": "2027-01-12",
-    "status": "new",
+    "status": "closing_soon",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197694",
     "official_url": null,
@@ -2273,6 +2273,25 @@
     "catch": "",
     "municipality": null,
     "first_seen": "2026-10-30"
+  },
+  {
+    "id": "jn-197818",
+    "title": "「新宮市新規開業資金利子補給金の申請について」",
+    "area": "和歌山県",
+    "areas": [
+      "和歌山県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-01-15",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197818",
+    "official_url": null,
+    "catch": "",
+    "municipality": "新宮市",
+    "first_seen": "2026-12-09"
   },
   {
     "id": "jn-198132",
@@ -2610,6 +2629,25 @@
     "catch": "",
     "municipality": "香芝市",
     "first_seen": "2026-12-11"
+  },
+  {
+    "id": "jn-197914",
+    "title": "「高岡市女性の働く環境改善促進事業支援補助金」",
+    "area": "富山県",
+    "areas": [
+      "富山県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-01-29",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197914",
+    "official_url": null,
+    "catch": "",
+    "municipality": "高岡市",
+    "first_seen": "2026-12-10"
   },
   {
     "id": "jn-194921",
@@ -7869,6 +7907,25 @@
     "first_seen": "2026-12-10"
   },
   {
+    "id": "jn-198123",
+    "title": "「五條市創業支援利子補給補助金の交付について」",
+    "area": "奈良県",
+    "areas": [
+      "奈良県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198123",
+    "official_url": null,
+    "catch": "",
+    "municipality": "五條市",
+    "first_seen": "2026-12-11"
+  },
+  {
     "id": "jn-197632",
     "title": "「佐賀県訪問看護ステーション規模拡大支援事業費補助金について」",
     "area": "佐賀県",
@@ -8249,25 +8306,6 @@
     "first_seen": "2026-12-04"
   },
   {
-    "id": "jn-194858",
-    "title": "「上小阿仁村小規模事業者経営改善資金利子補給」",
-    "area": "秋田県",
-    "areas": [
-      "秋田県"
-    ],
-    "employees": "規模指定なし",
-    "max_limit": null,
-    "start": null,
-    "end": null,
-    "status": "open",
-    "source": "jnet21",
-    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/194858",
-    "official_url": null,
-    "catch": "",
-    "municipality": "上小阿仁村",
-    "first_seen": "2026-10-28"
-  },
-  {
     "id": "jn-197660",
     "title": "「新宮市ビジネスチャンス支援補助金」",
     "area": "和歌山県",
@@ -8532,25 +8570,6 @@
     "catch": "",
     "municipality": "日高川町",
     "first_seen": "2026-12-04"
-  },
-  {
-    "id": "jn-194916",
-    "title": "「八幡浜市事業承継補助金のご案内」",
-    "area": "愛媛県",
-    "areas": [
-      "愛媛県"
-    ],
-    "employees": "規模指定なし",
-    "max_limit": null,
-    "start": null,
-    "end": null,
-    "status": "open",
-    "source": "jnet21",
-    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/194916",
-    "official_url": null,
-    "catch": "",
-    "municipality": "八幡浜市",
-    "first_seen": "2026-10-28"
   },
   {
     "id": "jn-197940",
