@@ -19,67 +19,6 @@
     "first_seen": "2026-12-01"
   },
   {
-    "id": "a0WJ200000CDXmVMAX",
-    "title": "【令和８年度】INPIT外国出願補助金（中間手続補助）",
-    "max_limit": 500000,
-    "area": "全国",
-    "areas": [
-      "全国"
-    ],
-    "employees": "300名以下",
-    "start": "2026-04-01",
-    "end": "2026-12-14",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXmVMAX",
-    "official_url": "https://www.inpit.go.jp/shien/gaikoku/index.html",
-    "catch": "中小企業者等の外国での特許、実用新案、意匠、商標の権利取得を支援します！",
-    "first_seen": "2026-06-18"
-  },
-  {
-    "id": "a0WfQ000003dVevUAE",
-    "title": "GX地域共創補助金2026",
-    "max_limit": 25000000000,
-    "area": "全国",
-    "areas": [
-      "全国"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-11-09",
-    "end": "2026-12-14",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003dVevUAE",
-    "official_url": "https://r8.gx-area-hojo.jp/",
-    "catch": "【応募申請】R8年度GX地域共創補助金（2次公募）",
-    "first_seen": "2026-11-27"
-  },
-  {
-    "id": "a0WfQ000003rcVFUAY",
-    "title": "経営力強化に向けた創意工夫チャレンジ促進事業助成金（賃上げ重点コース）【令和8年度第3回】",
-    "max_limit": 6000000,
-    "area": "茨城県 / 栃木県 / 群馬県 / 埼玉県 / 千葉県 / 東京都 / 神奈川県 / 山梨県",
-    "areas": [
-      "茨城県",
-      "栃木県",
-      "群馬県",
-      "埼玉県",
-      "千葉県",
-      "東京都",
-      "神奈川県",
-      "山梨県"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-11-16",
-    "end": "2026-12-14",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003rcVFUAY",
-    "official_url": "https://www.tokyo-kosha.or.jp/support/josei/jigyo/soui-challenge/juuten/index.html",
-    "catch": "物価高騰などに創意工夫で強みを伸ばし、立ち向かう企業を応援",
-    "first_seen": "2026-11-27"
-  },
-  {
     "id": "a0WJ200000CDaTEMA1",
     "title": "女性の活躍推進に向けた職場環境改善奨励金　撤回届",
     "max_limit": 1800000,
@@ -114,24 +53,6 @@
     "official_url": "https://jyokatsu-project.jp/program/",
     "catch": "女性が活躍できる職場づくりを全力でサポート",
     "first_seen": "2026-06-18"
-  },
-  {
-    "id": "a0WJ200000CDXkTMAX",
-    "title": "令和８年度展示会出展助成事業",
-    "max_limit": 1500000,
-    "area": "東京都",
-    "areas": [
-      "東京都"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-11-30",
-    "end": "2026-12-14",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXkTMAX",
-    "official_url": "https://www.tokyo-kosha.or.jp/support/josei/jigyo/tenjikai/r8/index.html",
-    "catch": "ＢtoＢの展示会への出展費用等を助成します",
-    "first_seen": "2026-12-01"
   },
   {
     "id": "jn-197370",
@@ -2090,6 +2011,24 @@
     "first_seen": "2026-12-08"
   },
   {
+    "id": "a0WfQ000004TGALUA4",
+    "title": "R8年度第2回 インキュベーション施設支援機能強化事業助成金",
+    "max_limit": 10000000,
+    "area": "東京都",
+    "areas": [
+      "東京都"
+    ],
+    "employees": "300名以下",
+    "start": "2026-12-14",
+    "end": "2027-01-07",
+    "status": "closing_soon",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004TGALUA4",
+    "official_url": "https://startup-station.jp/m2/services/sogyokassei-incu/shien-kyoka/",
+    "catch": "",
+    "first_seen": "2026-12-14"
+  },
+  {
     "id": "jn-198165",
     "title": "「 ​​​​​​令和8年度佐世保市外国人材受入・定着促進補助金」",
     "area": "長崎県",
@@ -2175,7 +2114,7 @@
     "max_limit": null,
     "start": null,
     "end": "2027-01-13",
-    "status": "open",
+    "status": "closing_soon",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197570",
     "official_url": null,
@@ -2537,6 +2476,42 @@
     "catch": "",
     "municipality": null,
     "first_seen": "2026-12-11"
+  },
+  {
+    "id": "a0WfQ000004XbmTUAS",
+    "title": "【二次公募】令和7年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）",
+    "max_limit": 4000000000,
+    "area": "全国",
+    "areas": [
+      "全国"
+    ],
+    "employees": "従業員数の制約なし",
+    "start": "2026-12-14",
+    "end": "2027-01-22",
+    "status": "new",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004XbmTUAS",
+    "official_url": null,
+    "catch": "【二次公募】令和7年度補正グローバルサウス未来志向型共創等事業（大型実証　ASEAN加盟国）",
+    "first_seen": "2026-12-14"
+  },
+  {
+    "id": "a0WfQ000004HcxpUAC",
+    "title": "令和７年度補正グローバルサウス未来志向型共創等事業費補助金（大型実証 非ＡＳＥＡＮ加盟国：二次公募）",
+    "max_limit": 4000000000,
+    "area": "全国",
+    "areas": [
+      "全国"
+    ],
+    "employees": "従業員数の制約なし",
+    "start": "2026-12-14",
+    "end": "2027-01-22",
+    "status": "new",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004HcxpUAC",
+    "official_url": "https://r7h-gs-hojo-web-lsna.jp/",
+    "catch": "令和７年度補正グローバルサウス補助金（大型実証事業実施事業者の募集（補助））",
+    "first_seen": "2026-12-14"
   },
   {
     "id": "a0WfQ000004LT4jUAG",
@@ -3731,6 +3706,24 @@
     "first_seen": "2026-12-09"
   },
   {
+    "id": "a0WfQ000004F3t9UAC",
+    "title": "「グリーンイノベーション基金事業の俯瞰及び活用に関する調査」の公募",
+    "max_limit": 0,
+    "area": "全国",
+    "areas": [
+      "全国"
+    ],
+    "employees": "従業員数の制約なし",
+    "start": "2026-12-14",
+    "end": "2027-02-15",
+    "status": "new",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004F3t9UAC",
+    "official_url": "https://www.nedo.go.jp/koubo/NA2_100294.html",
+    "catch": "",
+    "first_seen": "2026-12-14"
+  },
+  {
     "id": "jn-197939",
     "title": "「起業を目指す女性の伴走支援事業」",
     "area": "鳥取県",
@@ -4024,7 +4017,7 @@
     "max_limit": null,
     "start": "2026-12-14",
     "end": "2027-02-26",
-    "status": "upcoming",
+    "status": "open",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197367",
     "official_url": null,
