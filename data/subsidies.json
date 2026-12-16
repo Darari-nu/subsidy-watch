@@ -1,23 +1,5 @@
 [
   {
-    "id": "a0WfQ000003qLZhUAM",
-    "title": "「ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）」の公募",
-    "max_limit": 0,
-    "area": "全国",
-    "areas": [
-      "全国"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-11-16",
-    "end": "2026-12-16",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qLZhUAM",
-    "official_url": "https://www.nedo.go.jp/koubo/CD2_100456.html",
-    "catch": "",
-    "first_seen": "2026-11-27"
-  },
-  {
     "id": "a0WfQ000003pvCDUAY",
     "title": "令和８年度２次公募 情報処理・サービス・製造産業事業費補助金 （重要鉱物に係るサプライチェーン強靱化事業）",
     "max_limit": 0,
@@ -1027,6 +1009,24 @@
     "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000041oIDUAY",
     "official_url": "https://www.tokyo-kosha.or.jp/support/josei/jigyo/shokei-seicho-hanro/index.html",
     "catch": "更なる企業の成長を目指す後継者が取り組む新規事業展開を支援します！！",
+    "first_seen": "2026-11-27"
+  },
+  {
+    "id": "a0WfQ000003qLZhUAM",
+    "title": "「ポスト５Ｇ情報通信システム基盤強化研究開発事業／記録レス介護実現のための介護特化モデル等に関する研究開発（委託）」の公募",
+    "max_limit": 0,
+    "area": "全国",
+    "areas": [
+      "全国"
+    ],
+    "employees": "従業員数の制約なし",
+    "start": "2026-11-16",
+    "end": "2026-12-28",
+    "status": "closing_soon",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003qLZhUAM",
+    "official_url": "https://www.nedo.go.jp/koubo/CD2_100456.html",
+    "catch": "",
     "first_seen": "2026-11-27"
   },
   {
