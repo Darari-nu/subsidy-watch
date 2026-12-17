@@ -1,23 +1,5 @@
 [
   {
-    "id": "a0WfQ000003pvCDUAY",
-    "title": "令和８年度２次公募 情報処理・サービス・製造産業事業費補助金 （重要鉱物に係るサプライチェーン強靱化事業）",
-    "max_limit": 0,
-    "area": "全国",
-    "areas": [
-      "全国"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-11-06",
-    "end": "2026-12-16",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003pvCDUAY",
-    "official_url": "https://docs.google.com/forms/d/e/1FAIpQLSdGlIWPJcfwm2V1Ku_4G6tOpn_Yt_eK_4E_i-bP5mks1jwVoA/viewform?usp=dialog",
-    "catch": "",
-    "first_seen": "2026-11-27"
-  },
-  {
     "id": "a0WJ200000CDX1KMAX",
     "title": "中小企業人材確保のための奨学金返還支援事業【令和８年度企業登録】",
     "max_limit": 0,
@@ -536,6 +518,25 @@
     "first_seen": "2026-12-04"
   },
   {
+    "id": "jn-198484",
+    "title": "「太田市中小企業退職金共済制度加入促進助成金」",
+    "area": "群馬県",
+    "areas": [
+      "群馬県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2026-12-01",
+    "end": "2026-12-25",
+    "status": "closing_soon",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198484",
+    "official_url": null,
+    "catch": "",
+    "municipality": "太田市",
+    "first_seen": "2026-12-17"
+  },
+  {
     "id": "jn-197611",
     "title": "「津和野町米価高騰緊急対策事業補助金について」",
     "area": "島根県",
@@ -1028,6 +1029,25 @@
     "official_url": "https://www.nedo.go.jp/koubo/CD2_100456.html",
     "catch": "",
     "first_seen": "2026-11-27"
+  },
+  {
+    "id": "jn-198487",
+    "title": "「安中市店舗等改装等工事補助金について」",
+    "area": "群馬県",
+    "areas": [
+      "群馬県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2026-04-01",
+    "end": "2026-12-28",
+    "status": "closing_soon",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198487",
+    "official_url": null,
+    "catch": "",
+    "municipality": "安中市",
+    "first_seen": "2026-12-17"
   },
   {
     "id": "jn-198183",
@@ -2106,6 +2126,25 @@
     "first_seen": "2026-10-30"
   },
   {
+    "id": "jn-198434",
+    "title": "「障害者支援施設等物価高騰対策事業の実施について（光熱水道費等）」",
+    "area": "秋田県",
+    "areas": [
+      "秋田県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-01-15",
+    "status": "closing_soon",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198434",
+    "official_url": null,
+    "catch": "",
+    "municipality": null,
+    "first_seen": "2026-12-17"
+  },
+  {
     "id": "jn-197818",
     "title": "「新宮市新規開業資金利子補給金の申請について」",
     "area": "和歌山県",
@@ -2435,7 +2474,7 @@
     "employees": "従業員数の制約なし",
     "start": "2026-12-09",
     "end": "2027-01-25",
-    "status": "new",
+    "status": "open",
     "source": "jgrants",
     "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004LT4jUAG",
     "official_url": "https://www.nedo.go.jp/koubo/CD2_100462.html",
@@ -2686,6 +2725,25 @@
     "catch": "",
     "municipality": "佐伯市",
     "first_seen": "2026-12-16"
+  },
+  {
+    "id": "jn-198433",
+    "title": "「令和8年7月11日から13日及び7月29日から30日の豪雨により被災した農地・農業用施設の復旧に対する支援をします」",
+    "area": "秋田県",
+    "areas": [
+      "秋田県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-01-29",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198433",
+    "official_url": null,
+    "catch": "",
+    "municipality": "仙北市",
+    "first_seen": "2026-12-17"
   },
   {
     "id": "jn-197361",
@@ -3145,7 +3203,7 @@
     "employees": "300名以下",
     "start": "2026-12-01",
     "end": "2027-01-29",
-    "status": "new",
+    "status": "open",
     "source": "jgrants",
     "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004WLztUAG",
     "official_url": "https://www.fisc.jp/subsidy/ippin/",
@@ -3408,6 +3466,25 @@
     "first_seen": "2026-06-18"
   },
   {
+    "id": "jn-198506",
+    "title": "「鉄道を活かした湖北地域振興協議会『観光二次交通整備事業費補助金』≪二次募集≫」",
+    "area": "滋賀県",
+    "areas": [
+      "滋賀県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2026-12-15",
+    "end": "2027-02-05",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198506",
+    "official_url": null,
+    "catch": "",
+    "municipality": null,
+    "first_seen": "2026-12-17"
+  },
+  {
     "id": "jn-197745",
     "title": "【12/4追記】畜産敷料に対する補助を行います。",
     "area": "宮崎県",
@@ -3608,7 +3685,7 @@
     "max_limit": null,
     "start": null,
     "end": "2027-02-12",
-    "status": "new",
+    "status": "open",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197793",
     "official_url": null,
@@ -3627,7 +3704,7 @@
     "max_limit": null,
     "start": null,
     "end": "2027-02-12",
-    "status": "new",
+    "status": "open",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197798",
     "official_url": null,
@@ -3646,7 +3723,7 @@
     "max_limit": null,
     "start": "2026-12-07",
     "end": "2027-02-12",
-    "status": "new",
+    "status": "open",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197792",
     "official_url": null,
@@ -3913,6 +3990,25 @@
     "first_seen": "2026-12-10"
   },
   {
+    "id": "jn-198500",
+    "title": "「鹿屋市肥料価格高騰対策支援事業」",
+    "area": "鹿児島県",
+    "areas": [
+      "鹿児島県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-02-19",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198500",
+    "official_url": null,
+    "catch": "",
+    "municipality": "鹿屋市",
+    "first_seen": "2026-12-17"
+  },
+  {
     "id": "a0WJ200000CDdMCMA1",
     "title": "自立・帰還支援雇用創出企業立地補助金（商業施設等復興整備補助事業）（十一次公募）",
     "max_limit": 500000000,
@@ -3998,7 +4094,7 @@
     "max_limit": null,
     "start": null,
     "end": "2027-02-26",
-    "status": "new",
+    "status": "open",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197830",
     "official_url": null,
@@ -4017,7 +4113,7 @@
     "max_limit": null,
     "start": null,
     "end": "2027-02-26",
-    "status": "new",
+    "status": "open",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197829",
     "official_url": null,
@@ -4043,6 +4139,25 @@
     "catch": "",
     "municipality": "三次市",
     "first_seen": "2026-10-31"
+  },
+  {
+    "id": "jn-198509",
+    "title": "「上尾市創業資金融資利子補給補助金」",
+    "area": "埼玉県",
+    "areas": [
+      "埼玉県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-02-26",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198509",
+    "official_url": null,
+    "catch": "",
+    "municipality": "上尾市",
+    "first_seen": "2026-12-17"
   },
   {
     "id": "jn-198311",
@@ -4733,7 +4848,7 @@
     "max_limit": null,
     "start": "2026-09-19",
     "end": "2027-03-01",
-    "status": "new",
+    "status": "open",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197816",
     "official_url": null,
@@ -4872,6 +4987,25 @@
     "first_seen": "2026-12-10"
   },
   {
+    "id": "jn-198496",
+    "title": "「令和8年度中小企業経営改善計画等策定支援事業について」",
+    "area": "鹿児島県",
+    "areas": [
+      "鹿児島県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-03-05",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198496",
+    "official_url": null,
+    "catch": "",
+    "municipality": null,
+    "first_seen": "2026-12-17"
+  },
+  {
     "id": "jn-195196",
     "title": "「水田農業構造改革対策事業補助金について」",
     "area": "兵庫県",
@@ -4982,6 +5116,25 @@
     "official_url": "https://www.city.chino.lg.jp/soshiki/syoukou/729.html",
     "catch": "茅野市内の中小企業を応援！展示会・見本市への出展経費を最大40万円補助し、販路開拓を強力にサポートします。",
     "first_seen": "2026-06-18"
+  },
+  {
+    "id": "jn-198450",
+    "title": "【物産展への出店費用を補助】仙北市物産展出店支援事業費補助金について",
+    "area": "秋田県",
+    "areas": [
+      "秋田県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-03-17",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198450",
+    "official_url": null,
+    "catch": "",
+    "municipality": "仙北市",
+    "first_seen": "2026-12-17"
   },
   {
     "id": "a0WJ200000CDYUWMA5",
@@ -5202,6 +5355,25 @@
     "first_seen": "2026-12-04"
   },
   {
+    "id": "jn-198520",
+    "title": "「京田辺市中小企業成長支援事業補助金　募集案内」",
+    "area": "京都府",
+    "areas": [
+      "京都府"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-03-31",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198520",
+    "official_url": null,
+    "catch": "",
+    "municipality": "京田辺市",
+    "first_seen": "2026-12-17"
+  },
+  {
     "id": "jn-194584",
     "title": "「鏡野町中山間特別地域訪問介護サービス等支援事業補助金について」",
     "area": "岡山県",
@@ -5257,6 +5429,25 @@
     "catch": "",
     "municipality": "松江市",
     "first_seen": "2026-12-04"
+  },
+  {
+    "id": "jn-198457",
+    "title": "「美郷町雇用促進支援金」",
+    "area": "秋田県",
+    "areas": [
+      "秋田県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-03-31",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198457",
+    "official_url": null,
+    "catch": "",
+    "municipality": "美郷町",
+    "first_seen": "2026-12-17"
   },
   {
     "id": "jn-197920",
@@ -7786,6 +7977,25 @@
     "first_seen": "2026-12-11"
   },
   {
+    "id": "jn-198489",
+    "title": "「イクボス企業応援助成金」",
+    "area": "鹿児島県",
+    "areas": [
+      "鹿児島県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198489",
+    "official_url": null,
+    "catch": "",
+    "municipality": "いちき串木野市",
+    "first_seen": "2026-12-17"
+  },
+  {
     "id": "jn-197919",
     "title": "「とやま米粉商品開発支援事業費補助金について」",
     "area": "富山県",
@@ -7881,6 +8091,44 @@
     "first_seen": "2026-12-11"
   },
   {
+    "id": "jn-198461",
+    "title": "「奥出雲町地域商業重点支援事業費補助金」",
+    "area": "島根県",
+    "areas": [
+      "島根県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198461",
+    "official_url": null,
+    "catch": "",
+    "municipality": "奥出雲町",
+    "first_seen": "2026-12-17"
+  },
+  {
+    "id": "jn-198514",
+    "title": "「屋久島町特産品等販路拡大補助金事業」",
+    "area": "鹿児島県",
+    "areas": [
+      "鹿児島県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198514",
+    "official_url": null,
+    "catch": "",
+    "municipality": "屋久島町",
+    "first_seen": "2026-12-17"
+  },
+  {
     "id": "jn-198125",
     "title": "「外国人材定着支援事業補助金のご案内」",
     "area": "奈良県",
@@ -7917,6 +8165,25 @@
     "catch": "",
     "municipality": "橿原市",
     "first_seen": "2026-11-27"
+  },
+  {
+    "id": "jn-198472",
+    "title": "「企業価値向上補助金について」",
+    "area": "鹿児島県",
+    "areas": [
+      "鹿児島県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198472",
+    "official_url": null,
+    "catch": "",
+    "municipality": "大崎町",
+    "first_seen": "2026-12-17"
   },
   {
     "id": "jn-198181",
@@ -8109,6 +8376,82 @@
     "first_seen": "2026-12-11"
   },
   {
+    "id": "jn-198493",
+    "title": "「市内商工業者で制度資金の借入がある方へ」",
+    "area": "鹿児島県",
+    "areas": [
+      "鹿児島県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198493",
+    "official_url": null,
+    "catch": "",
+    "municipality": "南九州市",
+    "first_seen": "2026-12-17"
+  },
+  {
+    "id": "jn-198516",
+    "title": "「志布志市商工業資金利子補給金について」",
+    "area": "鹿児島県",
+    "areas": [
+      "鹿児島県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198516",
+    "official_url": null,
+    "catch": "",
+    "municipality": "志布志市",
+    "first_seen": "2026-12-17"
+  },
+  {
+    "id": "jn-198436",
+    "title": "「資格取得支援助成金」",
+    "area": "秋田県",
+    "areas": [
+      "秋田県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198436",
+    "official_url": null,
+    "catch": "",
+    "municipality": "北秋田市",
+    "first_seen": "2026-12-17"
+  },
+  {
+    "id": "jn-198452",
+    "title": "「事業者ECサイト活用補助金」",
+    "area": "秋田県",
+    "areas": [
+      "秋田県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198452",
+    "official_url": null,
+    "catch": "",
+    "municipality": "潟上市",
+    "first_seen": "2026-12-17"
+  },
+  {
     "id": "jn-196989",
     "title": "「七尾市チャレンジ支援補助金」",
     "area": "石川県",
@@ -8185,6 +8528,63 @@
     "first_seen": "2026-12-10"
   },
   {
+    "id": "jn-198470",
+    "title": "「商工業者事業拡大・拡充支援事業補助金」",
+    "area": "鹿児島県",
+    "areas": [
+      "鹿児島県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198470",
+    "official_url": null,
+    "catch": "",
+    "municipality": "阿久根市",
+    "first_seen": "2026-12-17"
+  },
+  {
+    "id": "jn-198465",
+    "title": "「商工業者事業継続支援事業」",
+    "area": "兵庫県",
+    "areas": [
+      "兵庫県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198465",
+    "official_url": null,
+    "catch": "",
+    "municipality": "神河町",
+    "first_seen": "2026-12-17"
+  },
+  {
+    "id": "jn-198491",
+    "title": "「商談会等に出展を予定している市内事業者への支援補助金」",
+    "area": "鹿児島県",
+    "areas": [
+      "鹿児島県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198491",
+    "official_url": null,
+    "catch": "",
+    "municipality": "南九州市",
+    "first_seen": "2026-12-17"
+  },
+  {
     "id": "jn-198151",
     "title": "「小規模事業者経営改善資金（マル経資金）利子補給制度について」",
     "area": "長崎県",
@@ -8242,6 +8642,25 @@
     "first_seen": "2026-12-04"
   },
   {
+    "id": "jn-198430",
+    "title": "「新たに外国人材を雇用する事業者を支援します！！」",
+    "area": "秋田県",
+    "areas": [
+      "秋田県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198430",
+    "official_url": null,
+    "catch": "",
+    "municipality": "北秋田市",
+    "first_seen": "2026-12-17"
+  },
+  {
     "id": "jn-197660",
     "title": "「新宮市ビジネスチャンス支援補助金」",
     "area": "和歌山県",
@@ -8271,7 +8690,7 @@
     "max_limit": null,
     "start": null,
     "end": null,
-    "status": "new",
+    "status": "open",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197817",
     "official_url": null,
@@ -8394,6 +8813,44 @@
     "first_seen": "2026-12-11"
   },
   {
+    "id": "jn-198486",
+    "title": "「地域農業活性化・農福連携支援事業補助金のご案内」",
+    "area": "鹿児島県",
+    "areas": [
+      "鹿児島県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198486",
+    "official_url": null,
+    "catch": "",
+    "municipality": "薩摩川内市",
+    "first_seen": "2026-12-17"
+  },
+  {
+    "id": "jn-198494",
+    "title": "「嬬恋村農産物等加工品開発支援事業補助金について」",
+    "area": "群馬県",
+    "areas": [
+      "群馬県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198494",
+    "official_url": null,
+    "catch": "",
+    "municipality": "嬬恋村",
+    "first_seen": "2026-12-17"
+  },
+  {
     "id": "jn-197656",
     "title": "「田辺市創業及び事業規模拡大支援事業費補助金及び雇用奨励金」",
     "area": "和歌山県",
@@ -8413,6 +8870,44 @@
     "first_seen": "2026-12-04"
   },
   {
+    "id": "jn-198510",
+    "title": "「東吾妻町新規就農者育成事業補助金」",
+    "area": "群馬県",
+    "areas": [
+      "群馬県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198510",
+    "official_url": null,
+    "catch": "",
+    "municipality": "東吾妻町",
+    "first_seen": "2026-12-17"
+  },
+  {
+    "id": "jn-198466",
+    "title": "「南さつま市地域水産物ブランド化推進事業」",
+    "area": "鹿児島県",
+    "areas": [
+      "鹿児島県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198466",
+    "official_url": null,
+    "catch": "",
+    "municipality": "南さつま市",
+    "first_seen": "2026-12-17"
+  },
+  {
     "id": "jn-197659",
     "title": "「燃油価格高騰緊急対策事業」",
     "area": "和歌山県",
@@ -8430,6 +8925,44 @@
     "catch": "",
     "municipality": "日高川町",
     "first_seen": "2026-12-04"
+  },
+  {
+    "id": "jn-198468",
+    "title": "「農林水産物加工機械等導入支援事業補助金のご案内」",
+    "area": "鹿児島県",
+    "areas": [
+      "鹿児島県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198468",
+    "official_url": null,
+    "catch": "",
+    "municipality": "薩摩川内市",
+    "first_seen": "2026-12-17"
+  },
+  {
+    "id": "jn-198460",
+    "title": "「美郷町中小企業の仕事と子育て両立支援応援事業」",
+    "area": "秋田県",
+    "areas": [
+      "秋田県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198460",
+    "official_url": null,
+    "catch": "",
+    "municipality": "美郷町",
+    "first_seen": "2026-12-17"
   },
   {
     "id": "jn-197940",
@@ -8468,6 +9001,25 @@
     "catch": "",
     "municipality": "防府市",
     "first_seen": "2026-12-08"
+  },
+  {
+    "id": "jn-198438",
+    "title": "「北秋田市販売促進事業補助金」",
+    "area": "秋田県",
+    "areas": [
+      "秋田県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198438",
+    "official_url": null,
+    "catch": "",
+    "municipality": "北秋田市",
+    "first_seen": "2026-12-17"
   },
   {
     "id": "jn-198170",
@@ -8689,7 +9241,7 @@
     "max_limit": null,
     "start": "2026-04-13",
     "end": null,
-    "status": "new",
+    "status": "open",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197795",
     "official_url": null,
@@ -8715,6 +9267,63 @@
     "catch": "",
     "municipality": "魚津市",
     "first_seen": "2026-12-10"
+  },
+  {
+    "id": "jn-198475",
+    "title": "【随時募集中！】令和8年度空き店舗を活用して開業する場合の整備費用を補助します～創業者テナントマッチング事業",
+    "area": "鹿児島県",
+    "areas": [
+      "鹿児島県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2026-12-01",
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198475",
+    "official_url": null,
+    "catch": "",
+    "municipality": "鹿児島市",
+    "first_seen": "2026-12-17"
+  },
+  {
+    "id": "jn-198478",
+    "title": "【募集中】薩摩川内市企業立地支援制度のご紹介",
+    "area": "鹿児島県",
+    "areas": [
+      "鹿児島県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198478",
+    "official_url": null,
+    "catch": "",
+    "municipality": "薩摩川内市",
+    "first_seen": "2026-12-17"
+  },
+  {
+    "id": "jn-198454",
+    "title": "【募集中】令和8年度副業・兼業人材活用促進事業費補助金について",
+    "area": "秋田県",
+    "areas": [
+      "秋田県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198454",
+    "official_url": null,
+    "catch": "",
+    "municipality": null,
+    "first_seen": "2026-12-17"
   },
   {
     "id": "jn-197645",
