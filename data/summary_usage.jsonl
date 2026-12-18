@@ -52,3 +52,5 @@
 {"at":"2026-12-15T15:22:04.889Z","model":"claude-haiku-5-5","summarized":6,"failed":0,"stop_reason":null,"input_tokens":10147,"output_tokens":4208}
 {"at":"2026-12-16T09:28:43.447Z","model":"claude-haiku-5-5","source":"jnet21","attempted":7,"summarized":0,"succeeded":0,"parse_failed":7,"api_failed":0,"failed":7,"stop_reason":null,"input_tokens":2706,"output_tokens":1730}
 {"at":"2026-12-17T01:45:30.399Z","model":"claude-haiku-5-5","source":"jnet21","attempted":40,"summarized":33,"succeeded":33,"parse_failed":7,"api_failed":0,"failed":7,"stop_reason":null,"input_tokens":14529,"output_tokens":10837}
+{"at":"2026-12-18T00:21:42.563Z","model":"claude-haiku-5-5","source":"jnet21","attempted":40,"summarized":38,"succeeded":38,"parse_failed":2,"api_failed":0,"failed":2,"stop_reason":null,"input_tokens":16094,"output_tokens":15304}
+{"at":"2026-12-18T00:21:58.664Z","model":"claude-haiku-5-5","summarized":1,"failed":0,"stop_reason":null,"input_tokens":944,"output_tokens":688}
