@@ -56,3 +56,5 @@
 {"at":"2026-12-18T00:21:58.664Z","model":"claude-haiku-5-5","summarized":1,"failed":0,"stop_reason":null,"input_tokens":944,"output_tokens":688}
 {"at":"2026-12-19T00:14:36.776Z","model":"claude-haiku-5-5","source":"jnet21","attempted":40,"summarized":30,"succeeded":30,"parse_failed":10,"api_failed":0,"failed":10,"stop_reason":null,"input_tokens":15394,"output_tokens":14035}
 {"at":"2026-12-19T23:49:22.746Z","model":"claude-haiku-5-5","source":"jnet21","attempted":33,"summarized":19,"succeeded":19,"parse_failed":14,"api_failed":0,"failed":14,"stop_reason":null,"input_tokens":12750,"output_tokens":8643}
+{"at":"2026-12-21T00:19:04.675Z","model":"claude-haiku-5-5","source":"jnet21","attempted":14,"summarized":3,"succeeded":3,"parse_failed":11,"api_failed":0,"failed":11,"stop_reason":null,"input_tokens":5365,"output_tokens":3701}
+{"at":"2026-12-21T00:19:18.460Z","model":"claude-haiku-5-5","summarized":1,"failed":0,"stop_reason":null,"input_tokens":1254,"output_tokens":188}

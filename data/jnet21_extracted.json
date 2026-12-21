@@ -5287,5 +5287,50 @@
     "page_text": "",
     "model": "claude-haiku-5-5",
     "at": "2026-12-19T23:48:31.021Z"
+  },
+  "jn-198639": {
+    "hash": "ded28b0293fcb80b",
+    "prefecture": "京都府",
+    "municipality": "舞鶴市",
+    "deadline": "2027-01-29",
+    "start": null,
+    "max_limit": null,
+    "who": "市内事業者",
+    "what": "多様な人材の確保に向けた職場環境改善",
+    "amount": "不明",
+    "note": "申込方法ほか詳細情報は「詳細情報を見る」から確認。",
+    "page_text": "",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-21T00:18:02.625Z"
+  },
+  "jn-198655": {
+    "hash": "5e71404ad336a546",
+    "prefecture": "宮城県",
+    "municipality": "多賀城市",
+    "deadline": "2026-12-28",
+    "start": null,
+    "max_limit": null,
+    "who": "市内農業者",
+    "what": "物価高騰による燃料価格や農業生産資材の価格高騰で増大した経営負担を支援し、持続可能な農業生産を支えるため",
+    "amount": "不明",
+    "note": "申請期限は令和8年12月28日（月曜日）必着。申込方法などの詳細は記事の「詳細情報を見る」から確認する必要がある。国の物価高騰対応重点支援地方創生臨時交付金を活用。",
+    "page_text": "",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-21T00:18:07.254Z"
+  },
+  "jn-198689": {
+    "hash": "33a792b4741c89e3",
+    "prefecture": "宮崎県",
+    "municipality": "西都市",
+    "deadline": "2026-12-25",
+    "start": null,
+    "max_limit": null,
+    "who": "新たに創業する方や事業を引き継ぎ、新事業・新分野に挑戦する方",
+    "what": "創業等支援",
+    "amount": "不明",
+    "note": "第5期申請。申請方法などの詳細は記事内の「詳細情報を見る」から確認が必要",
+    "page_text": "",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-21T00:18:12.078Z"
   }
 }

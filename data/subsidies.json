@@ -696,6 +696,25 @@
     "first_seen": "2026-12-19"
   },
   {
+    "id": "jn-198689",
+    "title": "【第5期申請】西都市創業等支援事業補助金について",
+    "area": "宮崎県",
+    "areas": [
+      "宮崎県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2026-12-25",
+    "status": "closing_soon",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198689",
+    "official_url": null,
+    "catch": "",
+    "municipality": "西都市",
+    "first_seen": "2026-12-19"
+  },
+  {
     "id": "jn-198169",
     "title": "【二次募集のお知らせ】令和8年度　宜野湾市企業立地支援事業（空き物件活用）",
     "area": "沖縄県",
@@ -963,6 +982,24 @@
     "official_url": "https://www.tokyo-kosha.or.jp/support/josei/jigyo/shokei-seicho-hanro/index.html",
     "catch": "更なる企業の成長を目指す後継者が取り組む新規事業展開を支援します！！",
     "first_seen": "2026-11-27"
+  },
+  {
+    "id": "a0WfQ000004BTqnUAG",
+    "title": "令和８年度在宅医療現場における防犯機器等導入支援事業",
+    "max_limit": 50000,
+    "area": "東京都",
+    "areas": [
+      "東京都"
+    ],
+    "employees": "従業員数の制約なし",
+    "start": "2026-11-23",
+    "end": "2026-12-26",
+    "status": "closing_soon",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004BTqnUAG",
+    "official_url": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/jigyo/h_gaiyou/iryo-bouhan",
+    "catch": "【東京都令和８年度事業】東京都では、在宅医療の現場で医療従事者が患者やその家族から受けるハラスメントの対策として、防犯機器等の導入を支援",
+    "first_seen": "2026-12-21"
   },
   {
     "id": "a0WfQ000003qLZhUAM",
@@ -1247,6 +1284,25 @@
     "catch": "",
     "municipality": "神戸市",
     "first_seen": "2026-12-03"
+  },
+  {
+    "id": "jn-198655",
+    "title": "「多賀城市農業者物価高騰支援給付金」",
+    "area": "宮城県",
+    "areas": [
+      "宮城県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2026-12-28",
+    "status": "closing_soon",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198655",
+    "official_url": null,
+    "catch": "",
+    "municipality": "多賀城市",
+    "first_seen": "2026-12-20"
   },
   {
     "id": "jn-198643",
@@ -2409,7 +2465,7 @@
     "max_limit": null,
     "start": "2026-12-21",
     "end": "2027-01-18",
-    "status": "upcoming",
+    "status": "closing_soon",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197559",
     "official_url": null,
@@ -2428,7 +2484,7 @@
     "max_limit": null,
     "start": null,
     "end": "2027-01-20",
-    "status": "open",
+    "status": "closing_soon",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197623",
     "official_url": null,
@@ -2447,7 +2503,7 @@
     "employees": "従業員数の制約なし",
     "start": "2026-10-07",
     "end": "2027-01-20",
-    "status": "open",
+    "status": "closing_soon",
     "source": "jgrants",
     "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDeC1MAL",
     "official_url": "https://www.nedo.go.jp/koubo/CA2_100541.html",
@@ -2982,6 +3038,25 @@
     "first_seen": "2026-12-19"
   },
   {
+    "id": "jn-198639",
+    "title": "「舞鶴市誰もが働きやすい職場づくり推進事業費補助金のご案内」",
+    "area": "京都府",
+    "areas": [
+      "京都府"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-01-29",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198639",
+    "official_url": null,
+    "catch": "",
+    "municipality": "舞鶴市",
+    "first_seen": "2026-12-20"
+  },
+  {
     "id": "jn-198433",
     "title": "「令和8年7月11日から13日及び7月29日から30日の豪雨により被災した農地・農業用施設の復旧に対する支援をします」",
     "area": "秋田県",
@@ -3295,7 +3370,7 @@
     "max_limit": null,
     "start": "2026-12-21",
     "end": "2027-01-29",
-    "status": "upcoming",
+    "status": "open",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197486",
     "official_url": null,
@@ -4691,7 +4766,7 @@
     "max_limit": null,
     "start": "2026-12-21",
     "end": "2027-02-26",
-    "status": "upcoming",
+    "status": "new",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198556",
     "official_url": null,
