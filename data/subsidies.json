@@ -1,61 +1,5 @@
 [
   {
-    "id": "jn-198527",
-    "title": "【国補助金】農地利用効率化等支援事業に係る要望調査のお知らせ",
-    "area": "新潟県",
-    "areas": [
-      "新潟県"
-    ],
-    "employees": "規模指定なし",
-    "max_limit": null,
-    "start": null,
-    "end": "2026-12-21",
-    "status": "closing_soon",
-    "source": "jnet21",
-    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198527",
-    "official_url": null,
-    "catch": "",
-    "municipality": "妙高市",
-    "first_seen": "2026-12-18"
-  },
-  {
-    "id": "jn-198403",
-    "title": "【要望調査】千葉県被災農業者営農再開緊急支援事業",
-    "area": "千葉県",
-    "areas": [
-      "千葉県"
-    ],
-    "employees": "規模指定なし",
-    "max_limit": null,
-    "start": null,
-    "end": "2026-12-21",
-    "status": "closing_soon",
-    "source": "jnet21",
-    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198403",
-    "official_url": null,
-    "catch": "",
-    "municipality": "匝瑳市",
-    "first_seen": "2026-12-16"
-  },
-  {
-    "id": "a0WfQ000003xRGzUAM",
-    "title": "【令和９年度・第１回】INPIT外国出願補助金",
-    "max_limit": 3000000,
-    "area": "全国",
-    "areas": [
-      "全国"
-    ],
-    "employees": "300名以下",
-    "start": "2026-11-30",
-    "end": "2026-12-21",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003xRGzUAM",
-    "official_url": "https://www.inpit.go.jp/shien/gaikoku/index.html",
-    "catch": "中小企業者等の外国での特許、実用新案、意匠、商標の権利取得を支援します！",
-    "first_seen": "2026-11-30"
-  },
-  {
     "id": "a0WfQ0000043Od4UAE",
     "title": "「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（b-2：人材育成）の追加公募",
     "max_limit": 0,
@@ -316,6 +260,25 @@
     "catch": "",
     "municipality": "高岡市",
     "first_seen": "2026-12-10"
+  },
+  {
+    "id": "jn-198753",
+    "title": "「三島市職場環境ウェルビーイング推進事業費補助金」",
+    "area": "静岡県",
+    "areas": [
+      "静岡県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2026-12-25",
+    "status": "closing_soon",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198753",
+    "official_url": null,
+    "catch": "",
+    "municipality": "三島市",
+    "first_seen": "2026-12-22"
   },
   {
     "id": "jn-198115",
@@ -1855,6 +1818,24 @@
     "first_seen": "2026-07-02"
   },
   {
+    "id": "a0WJ200000CDWZ9MAP",
+    "title": "令和７年度補正予算　商用車等の電動化促進事業",
+    "max_limit": 17500000000,
+    "area": "全国",
+    "areas": [
+      "全国"
+    ],
+    "employees": "従業員数の制約なし",
+    "start": "2026-04-24",
+    "end": "2026-12-31",
+    "status": "closing_soon",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDWZ9MAP",
+    "official_url": "https://www.levo.or.jp/wp-content/uploads/R7kouboyouryou.pdf",
+    "catch": "商用車（トラック）と充電設備の補助です",
+    "first_seen": "2026-06-18"
+  },
+  {
     "id": "a0WJ200000CDaTCMA1",
     "title": "令和８年_設備投資_事業化状況報告",
     "max_limit": 200000000,
@@ -2380,24 +2361,6 @@
     "first_seen": "2026-11-28"
   },
   {
-    "id": "a0WJ200000CDWZ9MAP",
-    "title": "令和７年度補正予算　商用車等の電動化促進事業",
-    "max_limit": 17500000000,
-    "area": "全国",
-    "areas": [
-      "全国"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-04-24",
-    "end": "2027-01-15",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDWZ9MAP",
-    "official_url": "https://www.levo.or.jp/wp-content/uploads/R7kouboyouryou.pdf",
-    "catch": "商用車（トラック）と充電設備の補助です",
-    "first_seen": "2026-06-18"
-  },
-  {
     "id": "jn-198698",
     "title": "「クリーンな飲食店づくり応援補助金（店内衛生環境整備補助金）」",
     "area": "東京都",
@@ -2474,6 +2437,25 @@
     "first_seen": "2026-12-04"
   },
   {
+    "id": "jn-198768",
+    "title": "「令和8年度　高槻市配食サービス事業者物価高対策支援金（第2回募集）」",
+    "area": "大阪府",
+    "areas": [
+      "大阪府"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2027-01-05",
+    "end": "2027-01-20",
+    "status": "upcoming",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198768",
+    "official_url": null,
+    "catch": "",
+    "municipality": "高槻市",
+    "first_seen": "2026-12-22"
+  },
+  {
     "id": "jn-197623",
     "title": "「令和8年度　邑南町農産物生産継続支援給付金のご案内」",
     "area": "島根県",
@@ -2521,7 +2503,7 @@
     "max_limit": null,
     "start": "2026-12-07",
     "end": "2027-01-21",
-    "status": "open",
+    "status": "closing_soon",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198155",
     "official_url": null,
@@ -2547,6 +2529,25 @@
     "catch": "",
     "municipality": null,
     "first_seen": "2026-12-10"
+  },
+  {
+    "id": "jn-198752",
+    "title": "「角田市園芸資材価格高騰対策事業費補助金について」",
+    "area": "宮城県",
+    "areas": [
+      "宮城県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-01-22",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198752",
+    "official_url": null,
+    "catch": "",
+    "municipality": "角田市",
+    "first_seen": "2026-12-22"
   },
   {
     "id": "jn-197473",
@@ -2597,7 +2598,7 @@
     "employees": "従業員数の制約なし",
     "start": "2026-12-14",
     "end": "2027-01-22",
-    "status": "new",
+    "status": "open",
     "source": "jgrants",
     "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004XbmTUAS",
     "official_url": null,
@@ -2615,7 +2616,7 @@
     "employees": "従業員数の制約なし",
     "start": "2026-12-14",
     "end": "2027-01-22",
-    "status": "new",
+    "status": "open",
     "source": "jgrants",
     "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004HcxpUAC",
     "official_url": "https://r7h-gs-hojo-web-lsna.jp/",
@@ -4081,6 +4082,63 @@
     ]
   },
   {
+    "id": "jn-198814",
+    "title": "「海外見本市出展支援事業」",
+    "area": "香川県",
+    "areas": [
+      "香川県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": 7,
+    "start": "2025-12-03",
+    "end": "2027-02-09",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198814",
+    "official_url": null,
+    "catch": "",
+    "municipality": null,
+    "first_seen": "2026-12-22"
+  },
+  {
+    "id": "jn-198812",
+    "title": "「競争力強化研究開発支援事業」",
+    "area": "香川県",
+    "areas": [
+      "香川県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": 9,
+    "start": "2026-12-03",
+    "end": "2027-02-09",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198812",
+    "official_url": null,
+    "catch": "",
+    "municipality": null,
+    "first_seen": "2026-12-22"
+  },
+  {
+    "id": "jn-198813",
+    "title": "「国内見本市出展・オンライン販路開拓支援事業」",
+    "area": "香川県",
+    "areas": [
+      "香川県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2026-12-03",
+    "end": "2027-02-09",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198813",
+    "official_url": null,
+    "catch": "",
+    "municipality": null,
+    "first_seen": "2026-12-22"
+  },
+  {
     "id": "jn-198160",
     "title": "「新かがわ中小企業応援ファンド等事業 令和9年度助成事業の募集」",
     "area": "香川県",
@@ -4098,6 +4156,25 @@
     "catch": "",
     "municipality": null,
     "first_seen": "2026-12-11"
+  },
+  {
+    "id": "jn-198811",
+    "title": "「新分野等チャレンジ支援事業」",
+    "area": "香川県",
+    "areas": [
+      "香川県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2026-12-03",
+    "end": "2027-02-09",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198811",
+    "official_url": null,
+    "catch": "",
+    "municipality": null,
+    "first_seen": "2026-12-22"
   },
   {
     "id": "jn-198633",
@@ -4319,7 +4396,7 @@
     "employees": "従業員数の制約なし",
     "start": "2026-12-14",
     "end": "2027-02-15",
-    "status": "new",
+    "status": "open",
     "source": "jgrants",
     "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004F3t9UAC",
     "official_url": "https://www.nedo.go.jp/koubo/NA2_100294.html",
@@ -5791,6 +5868,44 @@
     "first_seen": "2026-07-02"
   },
   {
+    "id": "jn-198772",
+    "title": "「セーフティネット支援金の受付（12月21日～3月5日まで）」",
+    "area": "鹿児島県",
+    "areas": [
+      "鹿児島県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2026-12-21",
+    "end": "2027-03-05",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198772",
+    "official_url": null,
+    "catch": "",
+    "municipality": "西之表市",
+    "first_seen": "2026-12-22"
+  },
+  {
+    "id": "jn-198757",
+    "title": "「貝塚市農業資材等価格高騰支援金について」",
+    "area": "大阪府",
+    "areas": [
+      "大阪府"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2027-02-16",
+    "end": "2027-03-05",
+    "status": "upcoming",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198757",
+    "official_url": null,
+    "catch": "",
+    "municipality": "貝塚市",
+    "first_seen": "2026-12-22"
+  },
+  {
     "id": "jn-197993",
     "title": "「滋賀県業務改善・賃上げ支援事業補助金」",
     "area": "滋賀県",
@@ -5808,6 +5923,25 @@
     "catch": "",
     "municipality": null,
     "first_seen": "2026-12-10"
+  },
+  {
+    "id": "jn-198732",
+    "title": "「焼津駅周辺まちなかの空き店舗等への出店に対し、家賃を助成します（家賃補助）」",
+    "area": "静岡県",
+    "areas": [
+      "静岡県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-03-05",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198732",
+    "official_url": null,
+    "catch": "",
+    "municipality": "焼津市",
+    "first_seen": "2026-12-22"
   },
   {
     "id": "jn-198727",
@@ -5922,6 +6056,25 @@
     "catch": "",
     "municipality": null,
     "first_seen": "2026-12-10"
+  },
+  {
+    "id": "jn-198776",
+    "title": "「香川県男性育休・両立支援企業奨励金を創設します」",
+    "area": "香川県",
+    "areas": [
+      "香川県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2027-02-01",
+    "end": "2027-03-12",
+    "status": "upcoming",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198776",
+    "official_url": null,
+    "catch": "",
+    "municipality": null,
+    "first_seen": "2026-12-22"
   },
   {
     "id": "a0WJ200000CDbyzMAD",
@@ -6858,6 +7011,24 @@
     "official_url": null,
     "catch": "エネルギー価格や物価高騰にお困りの中小企業様へ！省エネ設備更新の費用を最大200万円補助します。",
     "first_seen": "2026-08-17"
+  },
+  {
+    "id": "a0WfQ000004YQPBUA4",
+    "title": "旭川市 IT・デザイン関連企業 進出支援補助金",
+    "max_limit": 0,
+    "area": "北海道",
+    "areas": [
+      "北海道"
+    ],
+    "employees": "従業員数の制約なし",
+    "start": "2026-04-01",
+    "end": "2027-03-31",
+    "status": "new",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004YQPBUA4",
+    "official_url": "https://www.city.asahikawa.hokkaido.jp/hanyoukanri/kigyou_new/d077334.html",
+    "catch": "",
+    "first_seen": "2026-12-22"
   },
   {
     "id": "a0WJ200000CDYW4MAP",
@@ -8299,6 +8470,24 @@
     "first_seen": "2026-10-14"
   },
   {
+    "id": "a0WfQ000004YQ93UAG",
+    "title": "【北海道旭川市】旭川市工業等振興促進条例に基づく助成等",
+    "max_limit": 0,
+    "area": "北海道",
+    "areas": [
+      "北海道"
+    ],
+    "employees": "従業員数の制約なし",
+    "start": "2026-12-03",
+    "end": "2027-09-30",
+    "status": "new",
+    "source": "jgrants",
+    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004YQ93UAG",
+    "official_url": "https://www.city.asahikawa.hokkaido.jp/500/542/54501/545/p004187.html",
+    "catch": "",
+    "first_seen": "2026-12-22"
+  },
+  {
     "id": "jn-198592",
     "title": "「令和9年度　北谷町宿泊事業者受入環境整備補助金」",
     "area": "沖縄県",
@@ -9256,6 +9445,25 @@
     "first_seen": "2026-12-11"
   },
   {
+    "id": "jn-198755",
+    "title": "「園芸用資材価格高騰緊急対策支援補助金について」",
+    "area": "岩手県",
+    "areas": [
+      "岩手県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198755",
+    "official_url": null,
+    "catch": "",
+    "municipality": "二戸市",
+    "first_seen": "2026-12-22"
+  },
+  {
     "id": "jn-198461",
     "title": "「奥出雲町地域商業重点支援事業費補助金」",
     "area": "島根県",
@@ -9541,6 +9749,44 @@
     "first_seen": "2026-12-10"
   },
   {
+    "id": "jn-198733",
+    "title": "「湖西市ビジネスチャレンジ支援補助金（クラウドファンディング活用事業）」",
+    "area": "静岡県",
+    "areas": [
+      "静岡県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198733",
+    "official_url": null,
+    "catch": "",
+    "municipality": "湖西市",
+    "first_seen": "2026-12-22"
+  },
+  {
+    "id": "jn-198734",
+    "title": "「湖西市ビジネスチャレンジ支援補助金（テストマーケティング支援事業）」",
+    "area": "静岡県",
+    "areas": [
+      "静岡県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198734",
+    "official_url": null,
+    "catch": "",
+    "municipality": "湖西市",
+    "first_seen": "2026-12-22"
+  },
+  {
     "id": "jn-198123",
     "title": "「五條市創業支援利子補給補助金の交付について」",
     "area": "奈良県",
@@ -9558,6 +9804,25 @@
     "catch": "",
     "municipality": "五條市",
     "first_seen": "2026-12-11"
+  },
+  {
+    "id": "jn-198766",
+    "title": "「国東市農業後継者育成支援事業」",
+    "area": "大分県",
+    "areas": [
+      "大分県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198766",
+    "official_url": null,
+    "catch": "",
+    "municipality": "国東市",
+    "first_seen": "2026-12-22"
   },
   {
     "id": "jn-197632",
@@ -9615,6 +9880,25 @@
     "catch": "",
     "municipality": "桜井市",
     "first_seen": "2026-12-11"
+  },
+  {
+    "id": "jn-198735",
+    "title": "「産業財産権・海外産業財産権取得事業補助金（PAT支援事業）」",
+    "area": "静岡県",
+    "areas": [
+      "静岡県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198735",
+    "official_url": null,
+    "catch": "",
+    "municipality": "富士市",
+    "first_seen": "2026-12-22"
   },
   {
     "id": "jn-198493",
@@ -9748,6 +10032,25 @@
     "catch": "",
     "municipality": "七尾市",
     "first_seen": "2026-11-27"
+  },
+  {
+    "id": "jn-198770",
+    "title": "「社会福祉施設等物価高対策支援事業（令和8年度第2回）」",
+    "area": "大阪府",
+    "areas": [
+      "大阪府"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198770",
+    "official_url": null,
+    "catch": "",
+    "municipality": "高槻市",
+    "first_seen": "2026-12-22"
   },
   {
     "id": "jn-197984",
@@ -9919,6 +10222,25 @@
     "catch": "",
     "municipality": "上富田町",
     "first_seen": "2026-12-04"
+  },
+  {
+    "id": "jn-198690",
+    "title": "「沼津市資源循環型農業推進事業補助金」",
+    "area": "静岡県",
+    "areas": [
+      "静岡県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198690",
+    "official_url": null,
+    "catch": "",
+    "municipality": "沼津市",
+    "first_seen": "2026-12-22"
   },
   {
     "id": "jn-198622",
@@ -10318,6 +10640,25 @@
     "catch": "",
     "municipality": "島田市",
     "first_seen": "2026-12-19"
+  },
+  {
+    "id": "jn-198731",
+    "title": "「島田市観光商品開発支援事業費補助金」",
+    "area": "静岡県",
+    "areas": [
+      "静岡県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198731",
+    "official_url": null,
+    "catch": "",
+    "municipality": "島田市",
+    "first_seen": "2026-12-22"
   },
   {
     "id": "jn-198510",
