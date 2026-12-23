@@ -1,99 +1,5 @@
 [
   {
-    "id": "a0WfQ0000043Od4UAE",
-    "title": "「ポスト5G情報通信システム基盤強化研究開発事業（社会課題解決に向けた量子コンピュータ次世代機開発・実証の加速）」（b-2：人材育成）の追加公募",
-    "max_limit": 0,
-    "area": "全国",
-    "areas": [
-      "全国"
-    ],
-    "employees": "従業員数の制約なし",
-    "start": "2026-11-20",
-    "end": "2026-12-22",
-    "status": "closing_soon",
-    "source": "jgrants",
-    "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ0000043Od4UAE",
-    "official_url": "https://www.nedo.go.jp/koubo/CD2_100459.html",
-    "catch": "",
-    "first_seen": "2026-11-27"
-  },
-  {
-    "id": "jn-198529",
-    "title": "「千葉県被災農業者営農再開緊急支援事業の要望調査について」",
-    "area": "千葉県",
-    "areas": [
-      "千葉県"
-    ],
-    "employees": "規模指定なし",
-    "max_limit": null,
-    "start": null,
-    "end": "2026-12-22",
-    "status": "closing_soon",
-    "source": "jnet21",
-    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198529",
-    "official_url": null,
-    "catch": "",
-    "municipality": "茂原市",
-    "first_seen": "2026-12-18"
-  },
-  {
-    "id": "jn-197791",
-    "title": "「浜通り医療提供体制強化事業補助金について」",
-    "area": "福島県",
-    "areas": [
-      "福島県"
-    ],
-    "employees": "規模指定なし",
-    "max_limit": null,
-    "start": null,
-    "end": "2026-12-22",
-    "status": "closing_soon",
-    "source": "jnet21",
-    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197791",
-    "official_url": null,
-    "catch": "",
-    "municipality": null,
-    "first_seen": "2026-12-09"
-  },
-  {
-    "id": "jn-197487",
-    "title": "【R9事前協議（当初）】保健衛生施設等施設・設備整備費国庫補助金（精神科病院、精神科デイ・ケア施設、精神科救急車）について",
-    "area": "北海道",
-    "areas": [
-      "北海道"
-    ],
-    "employees": "規模指定なし",
-    "max_limit": null,
-    "start": null,
-    "end": "2026-12-22",
-    "status": "closing_soon",
-    "source": "jnet21",
-    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197487",
-    "official_url": null,
-    "catch": "",
-    "municipality": null,
-    "first_seen": "2026-12-04"
-  },
-  {
-    "id": "jn-197822",
-    "title": "【調布市商工会の補助金】「令和8年度 地域共生推進ふれあい商店等補助事業（バリアフリー化対策補助金）」申請受付中です！（申請締切：R8.12.22）",
-    "area": "東京都",
-    "areas": [
-      "東京都"
-    ],
-    "employees": "規模指定なし",
-    "max_limit": null,
-    "start": null,
-    "end": "2026-12-22",
-    "status": "closing_soon",
-    "source": "jnet21",
-    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197822",
-    "official_url": null,
-    "catch": "",
-    "municipality": "調布市",
-    "first_seen": "2026-12-09"
-  },
-  {
     "id": "jn-198594",
     "title": "「被災農業者営農再開緊急支援事業」",
     "area": "千葉県",
@@ -2522,7 +2428,7 @@
     "max_limit": null,
     "start": "2026-12-03",
     "end": "2027-01-22",
-    "status": "open",
+    "status": "closing_soon",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197955",
     "official_url": null,
@@ -2541,7 +2447,7 @@
     "max_limit": null,
     "start": null,
     "end": "2027-01-22",
-    "status": "new",
+    "status": "closing_soon",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198752",
     "official_url": null,
@@ -2560,7 +2466,7 @@
     "max_limit": null,
     "start": "2026-12-01",
     "end": "2027-01-22",
-    "status": "open",
+    "status": "closing_soon",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/197473",
     "official_url": null,
@@ -2579,7 +2485,7 @@
     "max_limit": null,
     "start": null,
     "end": "2027-01-22",
-    "status": "open",
+    "status": "closing_soon",
     "source": "jnet21",
     "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198152",
     "official_url": null,
@@ -2598,7 +2504,7 @@
     "employees": "従業員数の制約なし",
     "start": "2026-12-14",
     "end": "2027-01-22",
-    "status": "open",
+    "status": "closing_soon",
     "source": "jgrants",
     "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004XbmTUAS",
     "official_url": null,
@@ -2616,7 +2522,7 @@
     "employees": "従業員数の制約なし",
     "start": "2026-12-14",
     "end": "2027-01-22",
-    "status": "open",
+    "status": "closing_soon",
     "source": "jgrants",
     "jgrants_url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004HcxpUAC",
     "official_url": "https://r7h-gs-hojo-web-lsna.jp/",
@@ -2773,6 +2679,25 @@
     "first_seen": "2026-12-20"
   },
   {
+    "id": "jn-198834",
+    "title": "「京田辺市みんなにやさしい店舗づくり事業補助金　募集案内」",
+    "area": "京都府",
+    "areas": [
+      "京都府"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": 200000,
+    "start": null,
+    "end": "2027-01-29",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198834",
+    "official_url": null,
+    "catch": "",
+    "municipality": "京田辺市",
+    "first_seen": "2026-12-23"
+  },
+  {
     "id": "jn-198127",
     "title": "「香芝市合理的配慮の提供に関する事業費補助金の交付について」",
     "area": "奈良県",
@@ -2923,6 +2848,25 @@
     "catch": "",
     "municipality": "甲賀市",
     "first_seen": "2026-12-10"
+  },
+  {
+    "id": "jn-198751",
+    "title": "「台東区特定相談・一般相談連携機能強化支援事業補助金について」",
+    "area": "東京都",
+    "areas": [
+      "東京都"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-01-29",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198751",
+    "official_url": null,
+    "catch": "",
+    "municipality": "台東区",
+    "first_seen": "2026-12-22"
   },
   {
     "id": "jn-197490",
@@ -3987,6 +3931,25 @@
     "first_seen": "2026-06-18"
   },
   {
+    "id": "jn-198867",
+    "title": "「農業用資材高騰対策緊急支援事業補助金のご案内」",
+    "area": "長崎県",
+    "areas": [
+      "長崎県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-02-02",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198867",
+    "official_url": null,
+    "catch": "",
+    "municipality": "西海市",
+    "first_seen": "2026-12-23"
+  },
+  {
     "id": "jn-198506",
     "title": "「鉄道を活かした湖北地域振興協議会『観光二次交通整備事業費補助金』≪二次募集≫」",
     "area": "滋賀県",
@@ -4232,6 +4195,25 @@
     "catch": "",
     "municipality": null,
     "first_seen": "2026-12-01"
+  },
+  {
+    "id": "jn-198920",
+    "title": "「医療機関・社会福祉施設冬季緊急支援金（保護施設等）について」",
+    "area": "北海道",
+    "areas": [
+      "北海道"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": "2027-02-12",
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198920",
+    "official_url": null,
+    "catch": "",
+    "municipality": null,
+    "first_seen": "2026-12-23"
   },
   {
     "id": "jn-195031",
@@ -4623,6 +4605,25 @@
     "catch": "",
     "municipality": "明日香村",
     "first_seen": "2026-12-11"
+  },
+  {
+    "id": "jn-198878",
+    "title": "「ロボット導入検証補助金」の公募について",
+    "area": "愛知県",
+    "areas": [
+      "愛知県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2027-01-05",
+    "end": "2027-02-18",
+    "status": "upcoming",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198878",
+    "official_url": null,
+    "catch": "",
+    "municipality": null,
+    "first_seen": "2026-12-23"
   },
   {
     "id": "jn-197972",
@@ -6112,6 +6113,25 @@
     "catch": "",
     "municipality": "奈良市",
     "first_seen": "2026-12-11"
+  },
+  {
+    "id": "jn-198833",
+    "title": "「八千代町物価高騰対策小規模事業者支援金」",
+    "area": "茨城県",
+    "areas": [
+      "茨城県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": "2027-01-04",
+    "end": "2027-03-15",
+    "status": "upcoming",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198833",
+    "official_url": null,
+    "catch": "",
+    "municipality": "八千代町",
+    "first_seen": "2026-12-23"
   },
   {
     "id": "jn-198629",
@@ -9445,6 +9465,25 @@
     "first_seen": "2026-12-11"
   },
   {
+    "id": "jn-198863",
+    "title": "「飲食店等九谷焼利用促進事業補助金」",
+    "area": "石川県",
+    "areas": [
+      "石川県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198863",
+    "official_url": null,
+    "catch": "",
+    "municipality": "能美市",
+    "first_seen": "2026-12-23"
+  },
+  {
     "id": "jn-198755",
     "title": "「園芸用資材価格高騰緊急対策支援補助金について」",
     "area": "岩手県",
@@ -9709,6 +9748,25 @@
     "catch": "",
     "municipality": "倉吉市",
     "first_seen": "2026-12-10"
+  },
+  {
+    "id": "jn-198865",
+    "title": "「空き家店舗リフォーム補助金」",
+    "area": "福岡県",
+    "areas": [
+      "福岡県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198865",
+    "official_url": null,
+    "catch": "",
+    "municipality": "香春町",
+    "first_seen": "2026-12-23"
   },
   {
     "id": "jn-198647",
@@ -10811,6 +10869,25 @@
     "catch": "",
     "municipality": "美里町",
     "first_seen": "2026-12-19"
+  },
+  {
+    "id": "jn-198836",
+    "title": "「福井県制度融資「福井県中小企業緊急資金（令和8年8月大雨）」利子補給について」",
+    "area": "福井県",
+    "areas": [
+      "福井県"
+    ],
+    "employees": "規模指定なし",
+    "max_limit": null,
+    "start": null,
+    "end": null,
+    "status": "new",
+    "source": "jnet21",
+    "source_url": "https://j-net21.smrj.go.jp/snavi/articles/198836",
+    "official_url": null,
+    "catch": "",
+    "municipality": "坂井市",
+    "first_seen": "2026-12-23"
   },
   {
     "id": "jn-197940",
