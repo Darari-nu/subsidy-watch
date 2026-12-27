@@ -1,9 +1,6 @@
 {
-  "last_sweep": "2026-12-26T01:01:38.386Z",
-  "status": "partial",
-  "count": 630,
-  "errors": [
-    "\"IT\": HTTP 429 Too Many Requests",
-    "キーワード1件失敗のため前回の有効データ3件を保持（消失防止）"
-  ]
+  "last_sweep": "2026-12-27T00:30:01.173Z",
+  "status": "ok",
+  "count": 631,
+  "errors": []
 }
