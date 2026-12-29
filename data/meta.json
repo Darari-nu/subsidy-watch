@@ -1,6 +1,18 @@
 {
-  "last_sweep": "2026-12-28T00:50:42.067Z",
-  "status": "ok",
-  "count": 632,
-  "errors": []
+  "last_sweep": "2026-12-29T03:34:15.821Z",
+  "status": "failed",
+  "count": 624,
+  "errors": [
+    "\"事業\": fetch failed",
+    "\"支援\": fetch failed",
+    "\"補助\": fetch failed",
+    "\"中小\": fetch failed",
+    "\"IT\": fetch failed",
+    "\"ものづくり\": fetch failed",
+    "\"設備\": fetch failed",
+    "\"雇用\": fetch failed",
+    "\"省エネ\": fetch failed",
+    "\"創業\": fetch failed",
+    "全キーワードの取得に失敗したため、前回データを保持しました"
+  ]
 }
