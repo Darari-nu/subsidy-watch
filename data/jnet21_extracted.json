@@ -7177,5 +7177,20 @@
     "page_text": "",
     "model": "claude-haiku-5-5",
     "at": "2026-12-29T03:33:42.011Z"
+  },
+  "jn-197946": {
+    "hash": "2b4334254659b3e2",
+    "prefecture": "鳥取県",
+    "municipality": "倉吉市",
+    "deadline": "2027-01-31",
+    "start": null,
+    "max_limit": null,
+    "who": "賃上げを行う市内事業者",
+    "what": "「人材確保」や「女性活躍」等に資する事業",
+    "amount": "経費の一部を支援（金額の記載なし）",
+    "note": "申請方法ほか詳細は「詳細情報を見る」から確認が必要",
+    "page_text": "",
+    "model": "claude-haiku-5-5",
+    "at": "2026-12-30T01:50:05.730Z"
   }
 }
