@@ -1,7 +1,7 @@
 {
-  "last_sweep": "2026-12-31T01:35:11.619Z",
+  "last_sweep": "2027-01-01T01:51:50.641Z",
   "status": "failed",
-  "count": 624,
+  "count": 610,
   "errors": [
     "\"事業\": fetch failed",
     "\"支援\": fetch failed",
